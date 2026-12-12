@@ -41,6 +41,7 @@ REQUIRE_DELAY_TEST = os.environ.get("REQUIRE_DELAY_TEST", "0") == "1"
 MIHOMO_BIN = os.environ.get("MIHOMO_BIN") or shutil.which("mihomo") or ""
 
 URI_SOURCES = [
+    ("free-nodes-cn", "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/v2ray/cn.txt"),
     ("MetaFetch", "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.txt"),
     ("NodesRadar", "https://radarhub.top/v2ray.txt"),
     ("awesome-vpn", "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/all"),
@@ -48,6 +49,10 @@ URI_SOURCES = [
 ]
 
 CLASH_SOURCES = [
+    # China-optimized: already Mihomo delay-tested upstream and re-tested
+    # against a mainland-China target, sorted by that latency.
+    ("free-nodes-cn", "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/cn.yaml"),
+    ("free-nodes", "https://raw.githubusercontent.com/passionsu-su/free-nodes/main/clash/all.yaml"),
     ("MetaFetch", "https://raw.githubusercontent.com/lanzm/MetaFetch/master/list.meta.yml"),
     ("NodesRadar", "https://radarhub.top/clash.yaml"),
     ("awesome-vpn", "https://raw.githubusercontent.com/awesome-vpn/awesome-vpn/master/clash.yaml"),
@@ -243,7 +248,7 @@ def clean_proxy(proxy: dict) -> dict:
     return item
 
 
-def mihomo_delay_test(proxies: list[dict]) -> dict[str, int]:
+def mihomo_delay_test(proxies: list[dict], target: str = "http://www.gstatic.com/generate_204") -> dict[str, int]:
     """Run a Mihomo core and delay-test every proxy with a real HTTP request.
 
     Returns {proxy_name: delay_ms} for nodes that actually carried traffic.
@@ -288,7 +293,7 @@ def mihomo_delay_test(proxies: list[dict]) -> dict[str, int]:
 
             def test_one(name: str) -> tuple[str, int | None]:
                 query = urllib.parse.urlencode(
-                    {"url": "http://www.gstatic.com/generate_204", "timeout": DELAY_TIMEOUT_MS}
+                    {"url": target, "timeout": DELAY_TIMEOUT_MS}
                 )
                 url = "http://127.0.0.1:19090/proxies/%s/delay?%s" % (
                     urllib.parse.quote(name, safe=""),
@@ -445,7 +450,10 @@ def collect_clash(checker: EndpointChecker) -> tuple[list[dict], dict]:
             alive.append((250.0, str(proxy.get("_source", "")), proxy))
         elif latencies.get(ep) is not None:
             alive.append((float(latencies[ep]), str(proxy.get("_source", "")), proxy))
-    selected = round_robin_by_source(alive, TEST_CANDIDATES)
+    cn_alive = sorted([a for a in alive if a[1] == "free-nodes-cn"], key=lambda a: a[0])
+    other_alive = [a for a in alive if a[1] != "free-nodes-cn"]
+    selected = [a[2] for a in cn_alive]
+    selected += round_robin_by_source(other_alive, max(0, TEST_CANDIDATES - len(selected)))
 
     named: list[dict] = []
     used_names: set[str] = set()
@@ -465,9 +473,22 @@ def collect_clash(checker: EndpointChecker) -> tuple[list[dict], dict]:
 
     delays = mihomo_delay_test(named)
     delay_tested = len(named) if MIHOMO_BIN else 0
+    cn_delays: dict[str, int] = {}
     if delays:
-        verified = [p for p in named if p["name"] in delays]
-        verified.sort(key=lambda p: delays[p["name"]])
+        passed = [p for p in named if p["name"] in delays]
+        # Second pass: node -> mainland-China target. Combined with the
+        # China-optimized source above, this favors nodes with good
+        # connectivity toward China; the client AUTO group re-tests the
+        # user -> node leg locally.
+        cn_delays = mihomo_delay_test(
+            passed, target="http://connectivitycheck.platform.hicloud.com/generate_204"
+        )
+        if len(cn_delays) >= 20:
+            verified = [p for p in passed if p["name"] in cn_delays]
+            verified.sort(key=lambda p: cn_delays[p["name"]])
+        else:
+            verified = passed
+            verified.sort(key=lambda p: delays[p["name"]])
         kept = verified[:MAX_NODES]
     elif REQUIRE_DELAY_TEST:
         kept = []
@@ -482,6 +503,7 @@ def collect_clash(checker: EndpointChecker) -> tuple[list[dict], dict]:
         "check_passed": len(alive),
         "delay_tested": delay_tested,
         "delay_passed": len(delays),
+        "cn_delay_passed": len(cn_delays),
         "kept": len(kept),
         "types_kept": dict(collections.Counter(str(p.get("type")) for p in kept)),
     }
