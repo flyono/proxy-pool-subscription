@@ -1,0 +1,3555 @@
+mixed-port: 7890
+allow-lan: false
+mode: rule
+log-level: info
+ipv6: true
+proxies:
+- name: 🇬🇧 140 | MetaFetch
+  server: 82.38.31.216
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇫🇷 France 15 | NodesRadar
+  type: vmess
+  server: 162.19.82.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] | awesome-vpn
+  type: vless
+  server: 172.236.241.130
+  port: 443
+  uuid: 21117a67-21c2-4e2a-ba8f-bc49e23b0ae8
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: ibi0jOH5SfYhh7ycxdBrqq5oN4ajN3-dNiHKWC2VYWs
+    short-id: 51ecfe9e
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2117851927 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: 🇬🇧 118 | MetaFetch
+  server: 141.98.101.178
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇷🇴 Romania 01 | NodesRadar
+  type: ss
+  server: 82.152.132.211
+  port: 8044
+  cipher: chacha20-ietf-poly1305
+  password: iRQmIkswFo5Mf1IcqDHeL3gyB0ZYL49f
+  udp: true
+- name: 🇩🇪 Germany/Frankfurt am Main [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  type: vmess
+  server: avgobeat.org
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- alterId: 0
+  cipher: auto
+  name: vmess-1971566608 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.19.82.57
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇦 US 🇺🇸 | @Raydikalx | 89CA7F | MetaFetch
+  server: 149.40.57.135
+  port: 52014
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  tls: true
+  udp: true
+  sni: cloudflare.com
+  servername: cloudflare.com
+  flow: xtls-rprx-vision
+  client-fingerprint: random
+  network: tcp
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: 🇳🇱 Netherlands 48 | NodesRadar
+  type: ss
+  server: 193.29.139.132
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States/Los Angeles [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  type: vless
+  server: 142.111.17.243
+  port: 443
+  uuid: a0cbcae7-53b0-5972-a140-c896694207c2
+  udp: true
+  tls: true
+  servername: www.microsoft.com
+  reality-opts:
+    public-key: QaUDS7LuBlI9nqp38If1qiSgCJDJfnLiaSOGgs3HyWw
+    short-id: 85338d3f6157600a
+  client-fingerprint: chrome
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2117070468 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
+- name: 65 | MetaFetch
+  server: 202.50.253.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 108 | NodesRadar
+  type: vmess
+  server: 38.91.107.57
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇯🇵 Japan/Tokyo [GH:ermaozi/get_subscribe] | awesome-vpn
+  type: vless
+  server: jp-04.xinghang.org
+  port: 443
+  uuid: 9954bea0-c285-466a-a202-56be02073c0a
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: jp-04.xinghang.org
+  reality-opts:
+    public-key: nEM6WTxBnW4ZABbfcJ_qOjz4gMyygybhR-RuUB6nbQo
+    short-id: 030f3e53ac56f327
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: vmess-1973560040 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.57
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇦 109 | MetaFetch
+  server: 167.17.64.175
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 Singapore 07 | NodesRadar
+  type: ss
+  server: 129.150.59.74
+  port: 14384
+  cipher: 2022-blake3-aes-256-gcm
+  password: sUR6Ny8Y6PSvHhl/DUxconwxg6VZyFdsdfaVCvEatJo=:7bTEhHgpErKiRjE1ega+H6pcpJsNLFB0CjQseujAHrA=
+  udp: true
+- name: 🇬🇧 United Kingdom/Manchester [TG] | awesome-vpn
+  type: ss
+  server: 141.98.101.179
+  port: 443
+  password: shadowsocks
+  cipher: aes-128-gcm
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1996625351 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.57
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 120 | MetaFetch
+  server: 57.131.27.21
+  port: 8388
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
+  udp: true
+- name: 🇺🇸 United States 173 | NodesRadar
+  type: vmess
+  server: 38.128.66.241
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 United States/Los Angeles [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  type: vless
+  server: 172.235.32.253
+  port: 443
+  uuid: 62fe4c8e-2620-478c-9c39-3d4e12848ff4
+  udp: true
+  tls: true
+  servername: itunes.apple.com
+  reality-opts:
+    public-key: r__vI0YVD9j6Fttsb4aZ0TwvUggV493v6GILKXWIZwA
+    short-id: ac184496
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1975435343 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.57
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇬 150 | MetaFetch
+  server: 149.88.106.74
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 111 | NodesRadar
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  type: vless
+  server: 45.144.112.55
+  port: 443
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: yahoo.com
+  reality-opts:
+    public-key: e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg
+    short-id: c39cc7310a
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953765 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.91.107.57
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 117 | MetaFetch
+  server: 141.98.101.181
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- name: 🇳🇱 Netherlands 17 | NodesRadar
+  type: ss
+  server: 82.38.31.62
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇮🇱 Israel/Ashdod [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  type: vless
+  server: 185.95.231.156
+  port: 443
+  uuid: 1f8cf47a-b66a-4916-979f-26edfcf44eea
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.apple.com
+  reality-opts:
+    public-key: 8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To
+    short-id: a3a578ab
+  client-fingerprint: chrome
+- name: vless-2079106498 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  server: 82.117.225.12
+  servername: kuruish.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: US 🇺🇸 | @Raydikalx | 674F39 | MetaFetch
+  server: 38.64.138.135
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  sni: xmfhlpy.com
+  udp: true
+- name: 🇯🇵 Japan 08 | NodesRadar
+  type: ss
+  server: 8.216.14.14
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- name: 🇺🇸 United States/Redondo Beach [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  type: vless
+  server: 38.145.220.193
+  port: 443
+  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
+  udp: true
+  flow: xtls-rprx-vision
+  tls: true
+  servername: www.cloudflare.com
+  reality-opts:
+    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
+    short-id: 446efed1ff571486
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: vmess-2150166916 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.106.159
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 9E0E49 | MetaFetch
+  type: ss
+  server: 15.204.247.244
+  port: 443
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 🇺🇸 United States 179 | NodesRadar
+  type: vmess
+  server: 38.91.107.84
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2094353421 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.106.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇵🇱 134 | MetaFetch
+  server: 156.67.120.205
+  port: 51628
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  udp: true
+- name: 🇳🇱 Netherlands 14 | NodesRadar
+  type: ss
+  server: 82.38.31.191
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2099712149 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.91.106.159
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇸🇪SE_1|1.3MB/s | MetaFetch
+  server: 136.148.219.215
+  port: 443
+  type: vless
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  tls: true
+  udp: true
+  sni: samtalsrum.mooo.com
+  servername: samtalsrum.mooo.com
+  flow: xtls-rprx-vision
+  client-fingerprint: firefox
+  network: tcp
+  packet-encoding: xudp
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+- name: 🇩🇪 Germany 21 | NodesRadar
+  type: vmess
+  server: 193.108.117.61
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2080614540 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 138.199.55.246
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇨🇦 107 | MetaFetch
+  server: 167.17.64.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 Japan 10 | NodesRadar
+  type: ss
+  server: 8.216.19.169
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2078010031 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 138.199.55.246
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 03 | MetaFetch
+  server: 123.123.213.213
+  port: 53
+  type: ss
+  cipher: aes-128-gcm
+  password: 1d7177e4-bd16-455e-888d-3ae272ddf52a
+  udp: true
+- name: 🇳🇱 Netherlands 39 | NodesRadar
+  type: ss
+  server: 82.38.31.205
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2078010041 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 138.199.55.246
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 72 | MetaFetch
+  server: 123.123.213.213
+  port: 53
+  type: ss
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+  udp: true
+- name: 🇯🇵 Japan 11 | NodesRadar
+  type: ss
+  server: 8.209.253.213
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2008695023 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.40.57.135
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇺🇸 92 | MetaFetch
+  server: 152.53.1.57
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  udp: true
+- name: 🇺🇸 United States 157 | NodesRadar
+  type: vmess
+  server: 162.251.60.97
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2077795599 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 149.40.57.135
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: US 🇺🇸 | @Raydikalx | DED924 | MetaFetch
+  type: ss
+  server: 38.22.17.129
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇸🇬 Singapore 20 | NodesRadar
+  type: ss
+  server: 149.88.106.73
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1971566496 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.241
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | BBBCFF | MetaFetch
+  type: ss
+  server: 185.230.230.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 171 | NodesRadar
+  type: vmess
+  server: 38.64.138.135
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1975435120 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.241
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 168 | MetaFetch
+  server: 159.69.25.32
+  port: 2053
+  type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  udp: true
+- name: 🇺🇸 United States 099 | NodesRadar
+  type: vmess
+  server: 38.22.17.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: vmess-1989773090 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.241
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 171 | MetaFetch
+  server: 159.69.25.32
+  port: 2053
+  type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸 United States 113 | NodesRadar
+  type: vmess
+  server: 38.22.17.197
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2122755854 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.128.66.241
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 144 | MetaFetch
+  server: 82.38.31.213
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇬🇧 United Kingdom 17 | NodesRadar
+  type: ss
+  server: 146.70.46.214
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2150281433 | free-vpn-subscriptions
+  password: MpM6Z3u1zVnFjl6h
+  port: 8388
+  server: 194.87.41.84
+  type: ss
+  udp: true
+- name: 🇳🇱 143 | MetaFetch
+  server: 193.29.139.198
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States 174 | NodesRadar
+  type: vmess
+  server: 172.111.36.123
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: vless-2149363444 | free-vpn-subscriptions
+  network: ws
+  port: 443
+  server: 45.135.235.255
+  servername: worker3.coxiy35895.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 93cc7931-1c48-4377-a341-6f28e7e58d64
+- name: 🇹🇼 57 | MetaFetch
+  server: 69.8.139.31
+  port: 24249
+  type: ss
+  cipher: 2022-blake3-aes-256-gcm
+  password: /zbtgb09HkBdaKuXpdVICKsMSeoSUrJOS+QE2/qmJZg=:WlFxqhqCtj+LVgljeyK6Eu2tiwOg9A55NKTSYirulEs=
+  udp: true
+- name: 🇳🇱 Netherlands 53 | NodesRadar
+  type: ss
+  server: 82.38.31.47
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: vless-2149363426 | free-vpn-subscriptions
+  network: ws
+  port: 443
+  server: 45.135.235.255
+  servername: worker3.fivon81984.workers.dev
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 0b7337bf-dcff-432b-9ec6-b4fb6d22fc92
+- name: 67 | MetaFetch
+  server: 202.50.253.18
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 195 | NodesRadar
+  type: ss
+  server: 107.155.57.51
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887548 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 9522DF | MetaFetch
+  type: ss
+  server: 15.204.247.244
+  port: 4444
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  udp: true
+- name: 🇺🇸 United States 022 | NodesRadar
+  type: ss
+  server: 162.251.62.31
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2079106676 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  servername: 38.128.66.212
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 138 | MetaFetch
+  server: 82.38.31.162
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 United States 176 | NodesRadar
+  type: ss
+  server: 107.151.182.197
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2081189525 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 3492A7 | MetaFetch
+  type: ss
+  server: 216.106.178.169
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 042 | NodesRadar
+  type: ss
+  server: 167.88.63.99
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953773 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.128.66.212
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 145 | MetaFetch
+  server: 82.38.31.178
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States 098 | NodesRadar
+  type: ss
+  server: 38.121.43.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1988819784 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇬🇧 139 | MetaFetch
+  server: 82.38.31.181
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- name: 🇺🇸 United States 057 | NodesRadar
+  type: ss
+  server: 38.121.43.225
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1975435349 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 160 | MetaFetch
+  server: 102.37.156.224
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  udp: true
+- name: 🇺🇸 United States 119 | NodesRadar
+  type: vmess
+  server: 38.22.17.64
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887547 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 8.216.15.55
+  type: ss
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | F51004 | MetaFetch
+  type: ss
+  server: 149.40.57.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇵🇱 Poland 01 | NodesRadar
+  type: ss
+  server: 217.30.10.44
+  port: 9006
+  cipher: aes-256-cfb
+  password: FAdUvMJUq5vDgKEq
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887556 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 8.216.4.146
+  type: ss
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 5DCDAB | MetaFetch
+  type: ss
+  server: 15.204.233.41
+  port: 8882
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇩🇪 Germany 08 | NodesRadar
+  type: ss
+  server: 185.176.204.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2071831154 | free-vpn-subscriptions
+  network: tcp
+  port: 8443
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+  server: 8.217.1.203
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+- name: 🇨🇦 94 | MetaFetch
+  server: 51.222.141.125
+  port: 445
+  type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  udp: true
+- name: 🇺🇸 United States 046 | NodesRadar
+  type: ss
+  server: 98.98.79.198
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- client-fingerprint: chrome
+  name: vless-2079818386 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  server: 208.69.78.217
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- name: US 🇺🇸 | @Raydikalx | D9415D | MetaFetch
+  type: ss
+  server: 38.107.226.140
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 097 | NodesRadar
+  type: ss
+  server: 185.215.132.9
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: firefox
+  name: vless-2075092229 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  server: 208.69.78.217
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- name: US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 41 | NodesRadar
+  type: ss
+  server: 109.201.152.181
+  port: 443
+  cipher: aes-128-cfb
+  password: shadowsocks
+  udp: true
+- client-fingerprint: ios
+  name: vless-2078012477 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  server: 208.69.78.217
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- name: 68 | MetaFetch
+  server: 202.50.253.54
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 054 | NodesRadar
+  type: vmess
+  server: 167.88.63.47
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  name: vless-2093721473 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: Axg7f-wXfe0YQq6KnaJtVEdDzuJo5IMbFA_vIPi-XTU
+    short-id: e5bf7369f94cab43
+  server: 208.69.78.217
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d29d7c7e-3dc0-4f21-9861-501ffbf936ae
+- type: vmess
+  name: 🇺🇸_US_美国_IPV4 | MetaFetch
+  server: 172.66.0.1
+  port: 443
+  uuid: 0cf6d970-3f1d-4aae-a989-92a8f76ae3db
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: vmess.lbw666.dpdns.org
+  sni: vmess.lbw666.dpdns.org
+  network: ws
+  ws-opts:
+    path: /ws
+    headers:
+      Host: vmess.lbw666.dpdns.org
+- name: 🇫🇷 France 26 | NodesRadar
+  type: vmess
+  server: 172.99.189.239
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1971566512 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.84
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 5240B4 | MetaFetch
+  server: 67.220.85.46
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  network: tcp
+  tls: false
+  sni: null
+  udp: true
+- name: 🇺🇸 United States 183 | NodesRadar
+  type: vmess
+  server: 38.143.66.142
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1975435099 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.84
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 46741C | MetaFetch
+  server: 67.220.85.46
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: 67.220.85.46
+  udp: true
+- name: 🇳🇱 Netherlands 45 | NodesRadar
+  type: ss
+  server: 82.38.31.193
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1985689480 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.91.107.84
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇨🇦 US 🇺🇸 | @Raydikalx | B08CA5 | MetaFetch
+  server: 67.220.85.46
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: community.fastly.steamstatic.com
+  udp: true
+- name: 🇯🇵 Japan 12 | NodesRadar
+  type: ss
+  server: 8.216.9.190
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- cipher: rc4-md5
+  name: shadowsocks-1828227588 | free-vpn-subscriptions
+  password: 14fFPrbezE3HDZzsMOr6
+  port: 8080
+  server: 79.110.53.169
+  type: ss
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | BA43A3 | MetaFetch
+  server: 67.220.85.46
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: null
+  udp: true
+- name: 🇳🇱 Netherlands 62 | NodesRadar
+  type: ss
+  server: 82.38.31.212
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2149356364 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
+    short-id: 19d8c94b5d362b3c
+  server: 182.255.94.9
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
+- name: US 🇺🇸 | @Raydikalx | 66526B | MetaFetch
+  server: 67.220.85.46
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: aes-128-gcm
+  network: tcp
+  tls: false
+  sni: null
+  udp: true
+- name: 🇺🇸 United States 134 | NodesRadar
+  type: ss
+  server: 15.204.246.111
+  port: 5498
+  cipher: aes-256-gcm
+  password: lGqs95QkFHo2NV
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2149712824 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 3cVOaCX8vwQzAlIy1L8-lwc01WCx2oaWvi06zI6gIiU
+    short-id: 19d8c94b5d362b3c
+  server: 182.255.94.9
+  servername: gateway.icloud.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: c9b3f02b-3d7f-4b69-b00f-7872c9608d5b
+- name: 🇩🇪 149 | MetaFetch
+  server: 138.199.55.243
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇳🇱 Netherlands 64 | NodesRadar
+  type: ss
+  server: 82.38.31.39
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2074696751 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 159 | MetaFetch
+  server: 15.204.247.124
+  port: 2375
+  type: ss
+  cipher: aes-256-gcm
+  password: faBAoD54k87UJG7
+  udp: true
+- name: 🇬🇧 United Kingdom 03 | NodesRadar
+  type: vmess
+  server: 149.7.16.228
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2149739412 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  servername: 193.108.117.61
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 0C1ED5 | MetaFetch
+  type: ss
+  server: 38.99.82.34
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: TyWIy6paiFUX
+  udp: true
+- name: 🇬🇧 United Kingdom 04 | NodesRadar
+  type: ss
+  server: 66.163.117.245
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2005632516 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 193.108.117.61
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | AD633F | MetaFetch
+  server: 38.91.100.16
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  sni: xmfhlpy.com
+  udp: true
+- name: 🇺🇸 United States 040 | NodesRadar
+  type: ss
+  server: 167.88.63.39
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887529 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+  udp: true
+- type: vmess
+  name: 🇨🇳_CN_中国_IPV4 | MetaFetch
+  server: 39.108.113.127
+  port: 10086
+  uuid: b0253c6c-0b96-4950-bde1-669f13bc1a01
+  cipher: auto
+  alterId: 0
+  tls: false
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇺🇸 United States 130 | NodesRadar
+  type: vmess
+  server: 172.111.36.137
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2149442884 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6R0TLJAkg7iU6i8cZxhTlAh4XbcjN9bTId8pC9_pYSE
+    short-id: deb082597de3b923
+  server: 45.151.31.207
+  servername: tr1.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🇭🇰 119 | MetaFetch
+  server: 47.242.116.137
+  port: 10612
+  type: ss
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  udp: true
+- name: 🇬🇧 United Kingdom 10 | NodesRadar
+  type: ss
+  server: 146.70.61.18
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1971566621 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.60.97
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 102 | MetaFetch
+  server: 213.202.208.199
+  port: 7001
+  type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  udp: true
+- name: 🇺🇸 United States 001 | NodesRadar
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953727 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 162.251.60.97
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 146 | MetaFetch
+  server: 178.83.185.156
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 United States 002 | NodesRadar
+  type: vmess
+  server: 67.220.85.46
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1973548004 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.60.97
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 943FAE | MetaFetch
+  server: 38.107.226.5
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  sni: xmfhlpy.com
+  udp: true
+- name: 🇬🇧 United Kingdom 01 | NodesRadar
+  type: vmess
+  server: 142.202.51.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2002128061 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.60.97
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: CA 🇨🇦 | @Raydikalx | 3876CE | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: courses.explorecreativejobsandenhanceyourcareerportfolio.com
+  udp: true
+- name: 🇮🇹 Italy 10 | NodesRadar
+  type: ss
+  server: 91.201.65.122
+  port: 9070
+  cipher: aes-256-cfb
+  password: bf7v334KKDV3YDhH
+  udp: true
+- client-fingerprint: chrome
+  name: vless-2097913302 | free-vpn-subscriptions
+  network: ws
+  port: 443
+  reality-opts:
+    public-key: HiRJjG4A3cKRjmd2bfWtnU0Z32DzWxsytqFc88pCsDQ
+    short-id: 04bc2d25
+  server: 139.162.91.235
+  servername: itunes.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: df11261b-e25e-4dd5-8f41-752e00d53f00
+- name: CA 🇨🇦 | @Raydikalx | A53DAC | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: null
+  udp: true
+- name: 🇺🇸 United States 088 | NodesRadar
+  type: ss
+  server: 66.163.125.120
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2078010062 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA 🇨🇦 | @Raydikalx | 91E816 | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: learn.healthcarejobshubenhancemedicalprofessionalskillstoday.com
+  udp: true
+- name: 🇳🇱 Netherlands 57 | NodesRadar
+  type: ss
+  server: 82.38.31.184
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2108105489 | free-vpn-subscriptions
+  network: raw
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: 134.195.196.211
+  udp: true
+- name: 🇳🇱 Netherlands 19 | NodesRadar
+  type: ss
+  server: 82.38.31.186
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2078010080 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA 🇨🇦 | @Raydikalx | FF13DC | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: /?telegram---mehrosaboran
+  udp: true
+- name: 🇧🇬 Bulgaria 01 | NodesRadar
+  type: ss
+  server: 213.183.63.60
+  port: 9049
+  cipher: aes-256-cfb
+  password: PRBf4BS2HvJqtWxY
+  udp: true
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2103800431 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: CA 🇨🇦 | @Raydikalx | 00DD16 | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: '@vpnine1'
+  udp: true
+- name: 🇺🇸 United States 038 | NodesRadar
+  type: vmess
+  server: 38.91.100.16
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2008695044 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 38.91.101.196
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- name: 🇨🇦 47 | MetaFetch
+  server: d.p.e.x.k.y.1.3.b.ca01-ae5.entry.v51124-1.qpon
+  port: 20055
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇳🇱 Netherlands 40 | NodesRadar
+  type: ss
+  server: 193.29.139.168
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: QCXDxuDlTTMD7jtgHUjIoj
+  udp: true
+- name: vless-2149451213 | free-vpn-subscriptions
+  network: grpc
+  port: 20115
+  server: 82.26.79.192
+  servername: multilocation.voskvpn.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 6c167efe-240a-4563-93cd-77d462ce9829
+- name: 🇮🇷 135 | MetaFetch
+  server: 151.241.19.36
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇫🇷 France 33 | NodesRadar
+  type: vmess
+  server: 46.105.222.155
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: vless-2149396354 | free-vpn-subscriptions
+  network: grpc
+  port: 20115
+  server: 82.26.79.192
+  servername: multilocation.voskvpn.ru
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  udp: true
+  uuid: 92af69e0-1739-4149-a175-727276186064
+- name: 🇯🇵 24 | MetaFetch
+  server: u.5.e.m.c.y.y.3.b.jp04-ae5.entry.v51124-1.qpon
+  port: 493
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇯🇵 Japan 13 | NodesRadar
+  type: ss
+  server: 47.91.18.202
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2150057956 | free-vpn-subscriptions
+  network: tcp
+  port: 18443
+  reality-opts:
+    public-key: ulfjdJGzy7zVIaUZZFi5Rg3Pd2qV-OZsD--s29dS7Tk
+    short-id: 3379a30a9aebb4b2
+  server: 193.202.10.105
+  servername: germ57.snowdnvpno4.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d3eae435-38f7-4f2b-98d3-8a7ea360515c
+- name: 55 | MetaFetch
+  server: d8eur-08.cloud4orbit.com
+  port: 1049
+  type: ss
+  cipher: aes-128-gcm
+  password: 1d7177e4-bd16-455e-888d-3ae272ddf52a
+  udp: true
+- name: 🇩🇪 Germany 01 | NodesRadar
+  type: ss
+  server: 146.70.20.147
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887510 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 8.216.18.173
+  type: ss
+  udp: true
+- name: 79 | MetaFetch
+  server: d8eur-08.cloud4orbit.com
+  port: 1049
+  type: ss
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+  udp: true
+- name: 🇺🇸 United States 103 | NodesRadar
+  type: vmess
+  server: 162.251.62.35
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-1853341339 | free-vpn-subscriptions
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- type: vmess
+  name: 🇺🇸 机场推荐-dafei.de 美国 15_IPV4 | MetaFetch
+  server: 172.67.190.164
+  port: 443
+  uuid: 6a89a215-22bf-4bd7-9642-b95b2e09583a
+  cipher: auto
+  alterId: 0
+  tls: true
+  servername: guanwang.awsno.com
+  sni: guanwang.awsno.com
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /hls/cctv5phd.m3u8
+    headers:
+      Host: guanwang.awsno.com
+- name: 🇦🇹 Austria 01 | NodesRadar
+  type: vmess
+  server: 154.47.19.225
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-1858136353 | free-vpn-subscriptions
+  network: tcp
+  port: 23576
+  reality-opts:
+    public-key: 1y5h2FGWKXTJ9xLPCqPo6Mw7RxoZzh6fGkEQKNxpZ3s
+    short-id: ''
+  server: 15.204.97.219
+  servername: fuck.rkn
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+- name: 🇷🇸RS_1|1.3MB/s | MetaFetch
+  server: 188.114.98.0
+  port: 443
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  udp: true
+  sni: res-g4wj.sagereef.org
+  servername: res-g4wj.sagereef.org
+  client-fingerprint: unsafe
+  network: xhttp
+  alpn:
+  - h2
+  - http/1.1
+  packet-encoding: xudp
+  ws-opts:
+    path: /api/v1/media/upload/
+    headers:
+      Host: res-g4wj.sagereef.org
+- name: 🇺🇸 United States 039 | NodesRadar
+  type: vmess
+  server: 38.107.226.5
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2149356372 | free-vpn-subscriptions
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
+  server: 38.180.207.237
+  servername: kz2.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🇺🇸 153 | MetaFetch
+  server: 23.230.52.119
+  port: 42878
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
+  udp: true
+- name: 🇺🇸 United States 078 | NodesRadar
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: none
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2005630477 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.64.138.135
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 6AB77E | MetaFetch
+  type: ss
+  server: 185.215.132.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 080 | NodesRadar
+  type: vmess
+  server: 169.197.142.22
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1961344253 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.64.138.135
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇧🇷 巴西+V2CROSS.COM | MetaFetch
+  server: 179.253.160.59
+  port: 8443
+  type: vless
+  uuid: eba1353a-e926-476d-b92b-5370f85467be
+  tls: true
+  udp: true
+  sni: nl12.zelviroi.org
+  servername: nl12.zelviroi.org
+  flow: xtls-rprx-vision
+  client-fingerprint: edge
+  network: tcp
+  reality-opts:
+    public-key: awCMX-oqu_IX--GT6zFN730RlDibgKpd6pRFqkZ9SGI
+    short-id: bcc28fb511500088
+- name: 🇳🇱 Netherlands 16 | NodesRadar
+  type: ss
+  server: 82.38.31.194
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2078106132 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.64.138.135
+  servername: 38.64.138.135
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 101 | MetaFetch
+  server: 57.129.113.16
+  port: 8388
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  udp: true
+- name: 🇺🇸 United States 093 | NodesRadar
+  type: vmess
+  server: 162.251.62.42
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1975435113 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.64.138.135
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇩🇪 德国+V2CROSS.COM | MetaFetch
+  server: 212.2.36.103
+  port: 443
+  type: vless
+  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  tls: true
+  udp: true
+  sni: e9cc2et.se-p1.hopnode.icu
+  servername: e9cc2et.se-p1.hopnode.icu
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  reality-opts:
+    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
+    short-id: a712c20c9ae9fc24
+- name: 🇨🇭 Switzerland 04 | NodesRadar
+  type: ss
+  server: 23.166.88.189
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953744 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.64.138.135
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇭🇰 27 | MetaFetch
+  server: c.6.5.e.3.u.y.3.b.hk07-ae5.entry.v51124-1.qpon
+  port: 1420
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇺🇸 United States 137 | NodesRadar
+  type: vmess
+  server: 162.251.62.44
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2074194692 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.22.17.197
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 38E5C7 | MetaFetch
+  server: 159.89.87.21
+  port: 28190
+  type: vless
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  tls: true
+  udp: true
+  sni: aws.amazon.com
+  servername: aws.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  alpn:
+  - http/1.1
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+- name: 🇳🇱 Netherlands 01 | NodesRadar
+  type: ss
+  server: 82.38.31.165
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953784 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.22.17.197
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | B752E2 | MetaFetch
+  server: 159.89.87.21
+  port: 28190
+  type: vless
+  uuid: 14c80e0e-f7ce-4991-94fc-99a1db4a9b1e
+  tls: true
+  udp: true
+  sni: aws.amazon.com
+  servername: aws.amazon.com
+  flow: xtls-rprx-vision
+  client-fingerprint: chrome
+  network: tcp
+  ws-opts:
+    path: /
+  reality-opts:
+    public-key: ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno
+- name: 🇺🇸 United States 049 | NodesRadar
+  type: ss
+  server: 38.22.17.214
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2150212483 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 33zaT3jHXjtynSQ0Ucw9bK92-XH2zolJmuIeZ1XyZB0
+    short-id: e6
+  server: 161.97.160.224
+  servername: passport.yandex.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: b81b4d1b-7f20-48f1-82dc-d24bef898cab
+- name: US 🇺🇸 | @Raydikalx | 7BB59B | MetaFetch
+  type: ss
+  server: 67.220.73.178
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇪🇸 Spain 01 | NodesRadar
+  type: ss
+  server: 108.181.121.178
+  port: 443
+  cipher: chacha20-ietf-poly1305
+  password: WSyL4XTwNsdv
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1973547983 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 41 | MetaFetch
+  server: c.s.n.x.k.y.m.3.b.ar01-ae5.entry.v51124-1.qpon
+  port: 20025
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇨🇦 Canada 01 | NodesRadar
+  type: vmess
+  server: 134.195.196.211
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2149393371 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: 172.111.36.123
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇮🇳 103 | MetaFetch
+  server: 108.181.121.170
+  port: 443
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  udp: true
+- name: 🇨🇦 Canada 18 | NodesRadar
+  type: ss
+  server: 138.197.141.58
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1991166915 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 56 | MetaFetch
+  server: d8eur-08.cloud4orbit.com
+  port: 1061
+  type: ss
+  cipher: aes-128-gcm
+  password: 1d7177e4-bd16-455e-888d-3ae272ddf52a
+  udp: true
+- name: 🇳🇱 Netherlands 27 | NodesRadar
+  type: ss
+  server: 82.38.31.195
+  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2026844020 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: <nil>
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 80 | MetaFetch
+  server: d8eur-08.cloud4orbit.com
+  port: 1061
+  type: ss
+  cipher: aes-128-gcm
+  password: 47e6a676-0816-45b7-a490-39693282aff3
+  udp: true
+- name: 🇺🇸 United States 010 | NodesRadar
+  type: vmess
+  server: 67.220.95.3
+  port: 18000
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2102309802 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 172.111.36.123
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 96E9C3 | MetaFetch
+  type: ss
+  server: 45.86.51.18
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇨🇭 Switzerland 02 | NodesRadar
+  type: ss
+  server: 79.127.184.75
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2011485803 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 172.111.36.123
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 9298CE | MetaFetch
+  type: ss
+  server: leviko-us1843.shopingggg.ir
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 146 | NodesRadar
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1985247492 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 216.106.182.225
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 49 | MetaFetch
+  server: d.5.8.k.3.u.1.3.b.fr01-ae5.entry.v51124-1.qpon
+  port: 20065
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇳🇱 Netherlands 54 | NodesRadar
+  type: vmess
+  server: 188.166.81.135
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1973560054 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 216.106.182.225
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 158 | MetaFetch
+  server: 38.128.66.32
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 138 | NodesRadar
+  type: vmess
+  server: 38.91.106.182
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-1973547978 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 216.106.182.225
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 14836B | MetaFetch
+  server: 67.220.95.49
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  sni: xmfhlpy.com
+  udp: true
+- name: 🇺🇸 United States 051 | NodesRadar
+  type: ss
+  server: 38.22.17.139
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2149820694 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: CL-wWKkyNovU5MEYj2PMqeBL1FwVt9K0nNwKRoc9w30
+    short-id: ce4cd8d433634055
+  server: 176.109.108.223
+  servername: user-ru24.nfnpx.online
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🇺🇸 130 | MetaFetch
+  server: 185.164.175.81
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇬🇧 United Kingdom 13 | NodesRadar
+  type: ss
+  server: 98.98.207.163
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-1832691517 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls
+    short-id: 9f1fc5a631ef3126
+  server: 2.24.124.64
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 719b9354-45e2-4718-8709-d965b64554db
+- name: 🇩🇪 106 | MetaFetch
+  server: 38.109.228.110
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 109 | NodesRadar
+  type: vmess
+  server: 167.88.63.99
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2149441474 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: KASPzF7HJ8RvVh__wZLlxOTjBAe0hht2T1Tof-Ib3Bw
+    short-id: 3e8477a53e7269ba
+  server: 45.132.178.173
+  servername: ger10.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🇨🇦 95 | MetaFetch
+  server: 51.222.136.236
+  port: 8882
+  type: ss
+  cipher: aes-256-gcm
+  password: kDWvXYZoTBcGkC4
+  udp: true
+- name: 🇺🇸 United States 071 | NodesRadar
+  type: vmess
+  server: 167.88.63.39
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: vless-2149940494 | free-vpn-subscriptions
+  network: ws
+  port: 443
+  server: 167.17.70.66
+  servername: fr-free.fastestrelay.com
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 43BCAE0A-10A6-4003-8615-BD510F4215BA
+- name: 69 | MetaFetch
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 036 | NodesRadar
+  type: vmess
+  server: 172.245.106.236
+  port: 23567
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+  alterId: 0
+  cipher: auto
+  udp: true
+  network: http
+  http-opts:
+    method: GET
+    path:
+    - /x
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+- cipher: chacha20-ietf-poly1305
+  name: shadowsocks-1827145928 | free-vpn-subscriptions
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.199
+  type: ss
+  udp: true
+- name: 🇬🇧 137 | MetaFetch
+  server: 82.38.31.46
+  port: 8080
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  udp: true
+- name: 🇺🇸 United States 083 | NodesRadar
+  type: vmess
+  server: 167.88.63.37
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2149441457 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: kjUd2XnkDKju6yOKi5zDna2_iFt_TzXUlQRsIHp1AEk
+    short-id: fbe42a5d4788bacc
+  server: 178.214.124.2
+  servername: images.mycdn-io.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 04b767b4-8a7b-40a9-a7db-ae9b78f47af2
+- name: 70 | MetaFetch
+  server: 202.50.253.63
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇺🇸 United States 094 | NodesRadar
+  type: vmess
+  server: 67.220.74.188
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887489 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 47.245.54.15
+  type: ss
+  udp: true
+- name: 🇹🇼 166 | MetaFetch
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  udp: true
+- name: 🇺🇸 United States 031 | NodesRadar
+  type: ss
+  server: 15.204.246.107
+  port: 8888
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  udp: true
+- name: vless-2067640953 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  server: 216.106.185.158
+  servername: kuruish.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  udp: true
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- name: 🇸🇬 34 | MetaFetch
+  server: d.s.8.k.c.y.y.3.b.sg01-ae5.entry.v51124-1.qpon
+  port: 20000
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇺🇸 United States 101 | NodesRadar
+  type: vmess
+  server: 67.220.95.49
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- cipher: aes-256-gcm
+  name: shadowsocks-2072887480 | free-vpn-subscriptions
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+  udp: true
+- name: 🇯🇵 31 | MetaFetch
+  server: u.5.5.x.c.u.y.3.b.jp09-ae5.entry.v51124-1.qpon
+  port: 11158
+  type: ss
+  cipher: aes-256-gcm
+  password: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  udp: true
+- name: 🇺🇸 United States 156 | NodesRadar
+  type: ss
+  server: 138.199.43.159
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2074119981 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE
+    short-id: 670ed9f350bd8ee0
+  server: 82.118.19.153
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
+- name: 🇯🇵 11 | MetaFetch
+  server: cs5mkyc-g01.jp03-j7-vm0.entry.fr0528.art
+  port: 21581
+  type: vmess
+  uuid: 1b8cfa28-ff20-330a-8ed9-4da72d4c72ac
+  alterId: 1
+  cipher: auto
+  tls: true
+  servername: cs5mkyc-g01.jp03-j7-vm0.entry.fr0528.art
+  udp: true
+  sni: cs5mkyc-g01.jp03-j7-vm0.entry.fr0528.art
+- name: 🇺🇸 United States 070 | NodesRadar
+  type: ss
+  server: 169.197.140.247
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1971566499 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.22.17.64
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 8E071B | MetaFetch
+  type: ss
+  server: 38.64.138.135
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: 🇯🇵 Japan 14 | NodesRadar
+  type: ss
+  server: 8.216.8.84
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-1985689498 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.22.17.64
+  servername: ''
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇫🇷 161 | MetaFetch
+  server: 102.133.165.160
+  port: 16233
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  udp: true
+- name: 🇩🇪 Germany 12 | NodesRadar
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- alterId: 0
+  cipher: auto
+  name: vmess-2075847949 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.22.17.64
+  servername: 38.22.17.64
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 375870 | MetaFetch
+  server: 142.202.48.87
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: true
+  sni: xmfhlpy.com
+  udp: true
+- name: 🇩🇪 Germany 16 | NodesRadar
+  type: vmess
+  server: 185.177.229.95
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  client-fingerprint: chrome
+- alterId: 0
+  cipher: auto
+  name: vmess-2095953708 | free-vpn-subscriptions
+  network: raw
+  port: 1270
+  server: 38.22.17.64
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 165 | MetaFetch
+  server: 47.250.84.25
+  port: 443
+  type: trojan
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  udp: true
+- name: 🇯🇵 Japan 18 | NodesRadar
+  type: ss
+  server: 8.216.9.154
+  port: 5555
+  cipher: aes-256-gcm
+  password: '123456'
+  udp: true
+- client-fingerprint: edge
+  flow: xtls-rprx-vision
+  name: vless-2149442879 | free-vpn-subscriptions
+  network: raw
+  port: 443
+  reality-opts:
+    public-key: qPOGBkAI43ljz30wiuldy-99drHjAzZRo8ihELJbaU8
+    short-id: ae31864abedb1b6a
+  server: 82.202.136.113
+  servername: pl5.starmy.store
+  tls: true
+  type: vless
+  udp: true
+  uuid: 2c503dae-01ce-48f3-9cca-2bfd360d0e5a
+- name: 🇪🇪 爱沙尼亚+V2CROSS.COM | MetaFetch
+  server: 196.196.148.227
+  port: 443
+  type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  tls: true
+  udp: true
+  sni: 6d0d3ct.se5.h1clayd.shop
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: chrome
+  network: tcp
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- name: 🇺🇸 United States 188 | NodesRadar
+  type: vmess
+  server: 204.28.128.85
+  port: 443
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: avgobeat.org
+  network: ws
+  ws-opts:
+    path: /linkvws
+    headers:
+      Host: avgobeat.org
+- client-fingerprint: ios
+  name: vless-2078010776 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
+    short-id: c78cf8492031bfb0
+  server: 151.245.106.49
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+proxy-groups:
+- name: AUTO
+  type: url-test
+  url: http://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+  proxies:
+  - 🇬🇧 140 | MetaFetch
+  - 🇫🇷 France 15 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] | awesome-vpn
+  - vless-2117851927 | free-vpn-subscriptions
+  - 🇬🇧 118 | MetaFetch
+  - 🇷🇴 Romania 01 | NodesRadar
+  - 🇩🇪 Germany/Frankfurt am Main [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  - vmess-1971566608 | free-vpn-subscriptions
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 89CA7F | MetaFetch
+  - 🇳🇱 Netherlands 48 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vless-2117070468 | free-vpn-subscriptions
+  - 65 | MetaFetch
+  - 🇺🇸 United States 108 | NodesRadar
+  - 🇯🇵 Japan/Tokyo [GH:ermaozi/get_subscribe] | awesome-vpn
+  - vmess-1973560040 | free-vpn-subscriptions
+  - 🇨🇦 109 | MetaFetch
+  - 🇸🇬 Singapore 07 | NodesRadar
+  - 🇬🇧 United Kingdom/Manchester [TG] | awesome-vpn
+  - vmess-1996625351 | free-vpn-subscriptions
+  - 🇩🇪 120 | MetaFetch
+  - 🇺🇸 United States 173 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  - vmess-1975435343 | free-vpn-subscriptions
+  - 🇸🇬 150 | MetaFetch
+  - 🇺🇸 United States 111 | NodesRadar
+  - 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vmess-2095953765 | free-vpn-subscriptions
+  - 🇬🇧 117 | MetaFetch
+  - 🇳🇱 Netherlands 17 | NodesRadar
+  - 🇮🇱 Israel/Ashdod [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vless-2079106498 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 674F39 | MetaFetch
+  - 🇯🇵 Japan 08 | NodesRadar
+  - 🇺🇸 United States/Redondo Beach [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vmess-2150166916 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9E0E49 | MetaFetch
+  - 🇺🇸 United States 179 | NodesRadar
+  - vmess-2094353421 | free-vpn-subscriptions
+  - 🇵🇱 134 | MetaFetch
+  - 🇳🇱 Netherlands 14 | NodesRadar
+  - vmess-2099712149 | free-vpn-subscriptions
+  - 🇸🇪SE_1|1.3MB/s | MetaFetch
+  - 🇩🇪 Germany 21 | NodesRadar
+  - vless-2080614540 | free-vpn-subscriptions
+  - 🇨🇦 107 | MetaFetch
+  - 🇯🇵 Japan 10 | NodesRadar
+  - vless-2078010031 | free-vpn-subscriptions
+  - 03 | MetaFetch
+  - 🇳🇱 Netherlands 39 | NodesRadar
+  - vless-2078010041 | free-vpn-subscriptions
+  - 72 | MetaFetch
+  - 🇯🇵 Japan 11 | NodesRadar
+  - vless-2008695023 | free-vpn-subscriptions
+  - 🇺🇸 92 | MetaFetch
+  - 🇺🇸 United States 157 | NodesRadar
+  - vless-2077795599 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | DED924 | MetaFetch
+  - 🇸🇬 Singapore 20 | NodesRadar
+  - vmess-1971566496 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | BBBCFF | MetaFetch
+  - 🇺🇸 United States 171 | NodesRadar
+  - vmess-1975435120 | free-vpn-subscriptions
+  - 🇩🇪 168 | MetaFetch
+  - 🇺🇸 United States 099 | NodesRadar
+  - vmess-1989773090 | free-vpn-subscriptions
+  - 🇩🇪 171 | MetaFetch
+  - 🇺🇸 United States 113 | NodesRadar
+  - vmess-2122755854 | free-vpn-subscriptions
+  - 🇬🇧 144 | MetaFetch
+  - 🇬🇧 United Kingdom 17 | NodesRadar
+  - shadowsocks-2150281433 | free-vpn-subscriptions
+  - 🇳🇱 143 | MetaFetch
+  - 🇺🇸 United States 174 | NodesRadar
+  - vless-2149363444 | free-vpn-subscriptions
+  - 🇹🇼 57 | MetaFetch
+  - 🇳🇱 Netherlands 53 | NodesRadar
+  - vless-2149363426 | free-vpn-subscriptions
+  - 67 | MetaFetch
+  - 🇺🇸 United States 195 | NodesRadar
+  - shadowsocks-2072887548 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9522DF | MetaFetch
+  - 🇺🇸 United States 022 | NodesRadar
+  - vmess-2079106676 | free-vpn-subscriptions
+  - 🇬🇧 138 | MetaFetch
+  - 🇺🇸 United States 176 | NodesRadar
+  - vmess-2081189525 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 3492A7 | MetaFetch
+  - 🇺🇸 United States 042 | NodesRadar
+  - vmess-2095953773 | free-vpn-subscriptions
+  - 🇬🇧 145 | MetaFetch
+  - 🇺🇸 United States 098 | NodesRadar
+  - vmess-1988819784 | free-vpn-subscriptions
+  - 🇬🇧 139 | MetaFetch
+  - 🇺🇸 United States 057 | NodesRadar
+  - vmess-1975435349 | free-vpn-subscriptions
+  - 🇫🇷 160 | MetaFetch
+  - 🇺🇸 United States 119 | NodesRadar
+  - shadowsocks-2072887547 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | F51004 | MetaFetch
+  - 🇵🇱 Poland 01 | NodesRadar
+  - shadowsocks-2072887556 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 5DCDAB | MetaFetch
+  - 🇩🇪 Germany 08 | NodesRadar
+  - vless-2071831154 | free-vpn-subscriptions
+  - 🇨🇦 94 | MetaFetch
+  - 🇺🇸 United States 046 | NodesRadar
+  - vless-2079818386 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | D9415D | MetaFetch
+  - 🇺🇸 United States 097 | NodesRadar
+  - vless-2075092229 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  - 🇳🇱 Netherlands 41 | NodesRadar
+  - vless-2078012477 | free-vpn-subscriptions
+  - 68 | MetaFetch
+  - 🇺🇸 United States 054 | NodesRadar
+  - vless-2093721473 | free-vpn-subscriptions
+  - 🇺🇸_US_美国_IPV4 | MetaFetch
+  - 🇫🇷 France 26 | NodesRadar
+  - vmess-1971566512 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 5240B4 | MetaFetch
+  - 🇺🇸 United States 183 | NodesRadar
+  - vmess-1975435099 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 46741C | MetaFetch
+  - 🇳🇱 Netherlands 45 | NodesRadar
+  - vmess-1985689480 | free-vpn-subscriptions
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | B08CA5 | MetaFetch
+  - 🇯🇵 Japan 12 | NodesRadar
+  - shadowsocks-1828227588 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | BA43A3 | MetaFetch
+  - 🇳🇱 Netherlands 62 | NodesRadar
+  - vless-2149356364 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 66526B | MetaFetch
+  - 🇺🇸 United States 134 | NodesRadar
+  - vless-2149712824 | free-vpn-subscriptions
+  - 🇩🇪 149 | MetaFetch
+  - 🇳🇱 Netherlands 64 | NodesRadar
+  - vmess-2074696751 | free-vpn-subscriptions
+  - 🇺🇸 159 | MetaFetch
+  - 🇬🇧 United Kingdom 03 | NodesRadar
+  - vmess-2149739412 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 0C1ED5 | MetaFetch
+  - 🇬🇧 United Kingdom 04 | NodesRadar
+  - vmess-2005632516 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | AD633F | MetaFetch
+  - 🇺🇸 United States 040 | NodesRadar
+  - shadowsocks-2072887529 | free-vpn-subscriptions
+  - 🇨🇳_CN_中国_IPV4 | MetaFetch
+  - 🇺🇸 United States 130 | NodesRadar
+  - vless-2149442884 | free-vpn-subscriptions
+  - 🇭🇰 119 | MetaFetch
+  - 🇬🇧 United Kingdom 10 | NodesRadar
+  - vmess-1971566621 | free-vpn-subscriptions
+  - 🇩🇪 102 | MetaFetch
+  - 🇺🇸 United States 001 | NodesRadar
+  - vmess-2095953727 | free-vpn-subscriptions
+  - 146 | MetaFetch
+  - 🇺🇸 United States 002 | NodesRadar
+  - vmess-1973548004 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 943FAE | MetaFetch
+  - 🇬🇧 United Kingdom 01 | NodesRadar
+  - vmess-2002128061 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 3876CE | MetaFetch
+  - 🇮🇹 Italy 10 | NodesRadar
+  - vless-2097913302 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | A53DAC | MetaFetch
+  - 🇺🇸 United States 088 | NodesRadar
+  - vless-2078010062 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 91E816 | MetaFetch
+  - 🇳🇱 Netherlands 57 | NodesRadar
+  - vless-2108105489 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  - 🇳🇱 Netherlands 19 | NodesRadar
+  - vless-2078010080 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | FF13DC | MetaFetch
+  - 🇧🇬 Bulgaria 01 | NodesRadar
+  - vless-2103800431 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 00DD16 | MetaFetch
+  - 🇺🇸 United States 038 | NodesRadar
+  - vless-2008695044 | free-vpn-subscriptions
+  - 🇨🇦 47 | MetaFetch
+  - 🇳🇱 Netherlands 40 | NodesRadar
+  - vless-2149451213 | free-vpn-subscriptions
+  - 🇮🇷 135 | MetaFetch
+  - 🇫🇷 France 33 | NodesRadar
+  - vless-2149396354 | free-vpn-subscriptions
+  - 🇯🇵 24 | MetaFetch
+  - 🇯🇵 Japan 13 | NodesRadar
+  - vless-2150057956 | free-vpn-subscriptions
+  - 55 | MetaFetch
+  - 🇩🇪 Germany 01 | NodesRadar
+  - shadowsocks-2072887510 | free-vpn-subscriptions
+  - 79 | MetaFetch
+  - 🇺🇸 United States 103 | NodesRadar
+  - vless-1853341339 | free-vpn-subscriptions
+  - 🇺🇸 机场推荐-dafei.de 美国 15_IPV4 | MetaFetch
+  - 🇦🇹 Austria 01 | NodesRadar
+  - vless-1858136353 | free-vpn-subscriptions
+  - 🇷🇸RS_1|1.3MB/s | MetaFetch
+  - 🇺🇸 United States 039 | NodesRadar
+  - vless-2149356372 | free-vpn-subscriptions
+  - 🇺🇸 153 | MetaFetch
+  - 🇺🇸 United States 078 | NodesRadar
+  - vmess-2005630477 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 6AB77E | MetaFetch
+  - 🇺🇸 United States 080 | NodesRadar
+  - vmess-1961344253 | free-vpn-subscriptions
+  - 🇧🇷 巴西+V2CROSS.COM | MetaFetch
+  - 🇳🇱 Netherlands 16 | NodesRadar
+  - vmess-2078106132 | free-vpn-subscriptions
+  - 🇩🇪 101 | MetaFetch
+  - 🇺🇸 United States 093 | NodesRadar
+  - vmess-1975435113 | free-vpn-subscriptions
+  - 🇩🇪 德国+V2CROSS.COM | MetaFetch
+  - 🇨🇭 Switzerland 04 | NodesRadar
+  - vmess-2095953744 | free-vpn-subscriptions
+  - 🇭🇰 27 | MetaFetch
+  - 🇺🇸 United States 137 | NodesRadar
+  - vmess-2074194692 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 38E5C7 | MetaFetch
+  - 🇳🇱 Netherlands 01 | NodesRadar
+  - vmess-2095953784 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | B752E2 | MetaFetch
+  - 🇺🇸 United States 049 | NodesRadar
+  - vless-2150212483 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 7BB59B | MetaFetch
+  - 🇪🇸 Spain 01 | NodesRadar
+  - vmess-1973547983 | free-vpn-subscriptions
+  - 41 | MetaFetch
+  - 🇨🇦 Canada 01 | NodesRadar
+  - vmess-2149393371 | free-vpn-subscriptions
+  - 🇮🇳 103 | MetaFetch
+  - 🇨🇦 Canada 18 | NodesRadar
+  - vmess-1991166915 | free-vpn-subscriptions
+  - 56 | MetaFetch
+  - 🇳🇱 Netherlands 27 | NodesRadar
+  - vmess-2026844020 | free-vpn-subscriptions
+  - 80 | MetaFetch
+  - 🇺🇸 United States 010 | NodesRadar
+  - vmess-2102309802 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 96E9C3 | MetaFetch
+  - 🇨🇭 Switzerland 02 | NodesRadar
+  - vmess-2011485803 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9298CE | MetaFetch
+  - 🇺🇸 United States 146 | NodesRadar
+  - vmess-1985247492 | free-vpn-subscriptions
+  - 🇫🇷 49 | MetaFetch
+  - 🇳🇱 Netherlands 54 | NodesRadar
+  - vmess-1973560054 | free-vpn-subscriptions
+  - 🇺🇸 158 | MetaFetch
+  - 🇺🇸 United States 138 | NodesRadar
+  - vmess-1973547978 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 14836B | MetaFetch
+  - 🇺🇸 United States 051 | NodesRadar
+  - vless-2149820694 | free-vpn-subscriptions
+  - 🇺🇸 130 | MetaFetch
+  - 🇬🇧 United Kingdom 13 | NodesRadar
+  - vless-1832691517 | free-vpn-subscriptions
+  - 🇩🇪 106 | MetaFetch
+  - 🇺🇸 United States 109 | NodesRadar
+  - vless-2149441474 | free-vpn-subscriptions
+  - 🇨🇦 95 | MetaFetch
+  - 🇺🇸 United States 071 | NodesRadar
+  - vless-2149940494 | free-vpn-subscriptions
+  - 69 | MetaFetch
+  - 🇺🇸 United States 036 | NodesRadar
+  - shadowsocks-1827145928 | free-vpn-subscriptions
+  - 🇬🇧 137 | MetaFetch
+  - 🇺🇸 United States 083 | NodesRadar
+  - vless-2149441457 | free-vpn-subscriptions
+  - 70 | MetaFetch
+  - 🇺🇸 United States 094 | NodesRadar
+  - shadowsocks-2072887489 | free-vpn-subscriptions
+  - 🇹🇼 166 | MetaFetch
+  - 🇺🇸 United States 031 | NodesRadar
+  - vless-2067640953 | free-vpn-subscriptions
+  - 🇸🇬 34 | MetaFetch
+  - 🇺🇸 United States 101 | NodesRadar
+  - shadowsocks-2072887480 | free-vpn-subscriptions
+  - 🇯🇵 31 | MetaFetch
+  - 🇺🇸 United States 156 | NodesRadar
+  - vless-2074119981 | free-vpn-subscriptions
+  - 🇯🇵 11 | MetaFetch
+  - 🇺🇸 United States 070 | NodesRadar
+  - vmess-1971566499 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 8E071B | MetaFetch
+  - 🇯🇵 Japan 14 | NodesRadar
+  - vmess-1985689498 | free-vpn-subscriptions
+  - 🇫🇷 161 | MetaFetch
+  - 🇩🇪 Germany 12 | NodesRadar
+  - vmess-2075847949 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 375870 | MetaFetch
+  - 🇩🇪 Germany 16 | NodesRadar
+  - vmess-2095953708 | free-vpn-subscriptions
+  - 165 | MetaFetch
+  - 🇯🇵 Japan 18 | NodesRadar
+  - vless-2149442879 | free-vpn-subscriptions
+  - 🇪🇪 爱沙尼亚+V2CROSS.COM | MetaFetch
+  - 🇺🇸 United States 188 | NodesRadar
+  - vless-2078010776 | free-vpn-subscriptions
+- name: PROXY
+  type: select
+  proxies:
+  - AUTO
+  - DIRECT
+  - 🇬🇧 140 | MetaFetch
+  - 🇫🇷 France 15 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:ripaojiedian/freenode] | awesome-vpn
+  - vless-2117851927 | free-vpn-subscriptions
+  - 🇬🇧 118 | MetaFetch
+  - 🇷🇴 Romania 01 | NodesRadar
+  - 🇩🇪 Germany/Frankfurt am Main [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  - vmess-1971566608 | free-vpn-subscriptions
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | 89CA7F | MetaFetch
+  - 🇳🇱 Netherlands 48 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vless-2117070468 | free-vpn-subscriptions
+  - 65 | MetaFetch
+  - 🇺🇸 United States 108 | NodesRadar
+  - 🇯🇵 Japan/Tokyo [GH:ermaozi/get_subscribe] | awesome-vpn
+  - vmess-1973560040 | free-vpn-subscriptions
+  - 🇨🇦 109 | MetaFetch
+  - 🇸🇬 Singapore 07 | NodesRadar
+  - 🇬🇧 United Kingdom/Manchester [TG] | awesome-vpn
+  - vmess-1996625351 | free-vpn-subscriptions
+  - 🇩🇪 120 | MetaFetch
+  - 🇺🇸 United States 173 | NodesRadar
+  - 🇺🇸 United States/Los Angeles [GH:Mahdi0024/ProxyCollector] | awesome-vpn
+  - vmess-1975435343 | free-vpn-subscriptions
+  - 🇸🇬 150 | MetaFetch
+  - 🇺🇸 United States 111 | NodesRadar
+  - 🇺🇸 United States/New York [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vmess-2095953765 | free-vpn-subscriptions
+  - 🇬🇧 117 | MetaFetch
+  - 🇳🇱 Netherlands 17 | NodesRadar
+  - 🇮🇱 Israel/Ashdod [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vless-2079106498 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 674F39 | MetaFetch
+  - 🇯🇵 Japan 08 | NodesRadar
+  - 🇺🇸 United States/Redondo Beach [GH:SoliSpirit/v2ray-configs] | awesome-vpn
+  - vmess-2150166916 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9E0E49 | MetaFetch
+  - 🇺🇸 United States 179 | NodesRadar
+  - vmess-2094353421 | free-vpn-subscriptions
+  - 🇵🇱 134 | MetaFetch
+  - 🇳🇱 Netherlands 14 | NodesRadar
+  - vmess-2099712149 | free-vpn-subscriptions
+  - 🇸🇪SE_1|1.3MB/s | MetaFetch
+  - 🇩🇪 Germany 21 | NodesRadar
+  - vless-2080614540 | free-vpn-subscriptions
+  - 🇨🇦 107 | MetaFetch
+  - 🇯🇵 Japan 10 | NodesRadar
+  - vless-2078010031 | free-vpn-subscriptions
+  - 03 | MetaFetch
+  - 🇳🇱 Netherlands 39 | NodesRadar
+  - vless-2078010041 | free-vpn-subscriptions
+  - 72 | MetaFetch
+  - 🇯🇵 Japan 11 | NodesRadar
+  - vless-2008695023 | free-vpn-subscriptions
+  - 🇺🇸 92 | MetaFetch
+  - 🇺🇸 United States 157 | NodesRadar
+  - vless-2077795599 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | DED924 | MetaFetch
+  - 🇸🇬 Singapore 20 | NodesRadar
+  - vmess-1971566496 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | BBBCFF | MetaFetch
+  - 🇺🇸 United States 171 | NodesRadar
+  - vmess-1975435120 | free-vpn-subscriptions
+  - 🇩🇪 168 | MetaFetch
+  - 🇺🇸 United States 099 | NodesRadar
+  - vmess-1989773090 | free-vpn-subscriptions
+  - 🇩🇪 171 | MetaFetch
+  - 🇺🇸 United States 113 | NodesRadar
+  - vmess-2122755854 | free-vpn-subscriptions
+  - 🇬🇧 144 | MetaFetch
+  - 🇬🇧 United Kingdom 17 | NodesRadar
+  - shadowsocks-2150281433 | free-vpn-subscriptions
+  - 🇳🇱 143 | MetaFetch
+  - 🇺🇸 United States 174 | NodesRadar
+  - vless-2149363444 | free-vpn-subscriptions
+  - 🇹🇼 57 | MetaFetch
+  - 🇳🇱 Netherlands 53 | NodesRadar
+  - vless-2149363426 | free-vpn-subscriptions
+  - 67 | MetaFetch
+  - 🇺🇸 United States 195 | NodesRadar
+  - shadowsocks-2072887548 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9522DF | MetaFetch
+  - 🇺🇸 United States 022 | NodesRadar
+  - vmess-2079106676 | free-vpn-subscriptions
+  - 🇬🇧 138 | MetaFetch
+  - 🇺🇸 United States 176 | NodesRadar
+  - vmess-2081189525 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 3492A7 | MetaFetch
+  - 🇺🇸 United States 042 | NodesRadar
+  - vmess-2095953773 | free-vpn-subscriptions
+  - 🇬🇧 145 | MetaFetch
+  - 🇺🇸 United States 098 | NodesRadar
+  - vmess-1988819784 | free-vpn-subscriptions
+  - 🇬🇧 139 | MetaFetch
+  - 🇺🇸 United States 057 | NodesRadar
+  - vmess-1975435349 | free-vpn-subscriptions
+  - 🇫🇷 160 | MetaFetch
+  - 🇺🇸 United States 119 | NodesRadar
+  - shadowsocks-2072887547 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | F51004 | MetaFetch
+  - 🇵🇱 Poland 01 | NodesRadar
+  - shadowsocks-2072887556 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 5DCDAB | MetaFetch
+  - 🇩🇪 Germany 08 | NodesRadar
+  - vless-2071831154 | free-vpn-subscriptions
+  - 🇨🇦 94 | MetaFetch
+  - 🇺🇸 United States 046 | NodesRadar
+  - vless-2079818386 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | D9415D | MetaFetch
+  - 🇺🇸 United States 097 | NodesRadar
+  - vless-2075092229 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  - 🇳🇱 Netherlands 41 | NodesRadar
+  - vless-2078012477 | free-vpn-subscriptions
+  - 68 | MetaFetch
+  - 🇺🇸 United States 054 | NodesRadar
+  - vless-2093721473 | free-vpn-subscriptions
+  - 🇺🇸_US_美国_IPV4 | MetaFetch
+  - 🇫🇷 France 26 | NodesRadar
+  - vmess-1971566512 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 5240B4 | MetaFetch
+  - 🇺🇸 United States 183 | NodesRadar
+  - vmess-1975435099 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 46741C | MetaFetch
+  - 🇳🇱 Netherlands 45 | NodesRadar
+  - vmess-1985689480 | free-vpn-subscriptions
+  - 🇨🇦 US 🇺🇸 | @Raydikalx | B08CA5 | MetaFetch
+  - 🇯🇵 Japan 12 | NodesRadar
+  - shadowsocks-1828227588 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | BA43A3 | MetaFetch
+  - 🇳🇱 Netherlands 62 | NodesRadar
+  - vless-2149356364 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 66526B | MetaFetch
+  - 🇺🇸 United States 134 | NodesRadar
+  - vless-2149712824 | free-vpn-subscriptions
+  - 🇩🇪 149 | MetaFetch
+  - 🇳🇱 Netherlands 64 | NodesRadar
+  - vmess-2074696751 | free-vpn-subscriptions
+  - 🇺🇸 159 | MetaFetch
+  - 🇬🇧 United Kingdom 03 | NodesRadar
+  - vmess-2149739412 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 0C1ED5 | MetaFetch
+  - 🇬🇧 United Kingdom 04 | NodesRadar
+  - vmess-2005632516 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | AD633F | MetaFetch
+  - 🇺🇸 United States 040 | NodesRadar
+  - shadowsocks-2072887529 | free-vpn-subscriptions
+  - 🇨🇳_CN_中国_IPV4 | MetaFetch
+  - 🇺🇸 United States 130 | NodesRadar
+  - vless-2149442884 | free-vpn-subscriptions
+  - 🇭🇰 119 | MetaFetch
+  - 🇬🇧 United Kingdom 10 | NodesRadar
+  - vmess-1971566621 | free-vpn-subscriptions
+  - 🇩🇪 102 | MetaFetch
+  - 🇺🇸 United States 001 | NodesRadar
+  - vmess-2095953727 | free-vpn-subscriptions
+  - 146 | MetaFetch
+  - 🇺🇸 United States 002 | NodesRadar
+  - vmess-1973548004 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 943FAE | MetaFetch
+  - 🇬🇧 United Kingdom 01 | NodesRadar
+  - vmess-2002128061 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 3876CE | MetaFetch
+  - 🇮🇹 Italy 10 | NodesRadar
+  - vless-2097913302 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | A53DAC | MetaFetch
+  - 🇺🇸 United States 088 | NodesRadar
+  - vless-2078010062 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 91E816 | MetaFetch
+  - 🇳🇱 Netherlands 57 | NodesRadar
+  - vless-2108105489 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  - 🇳🇱 Netherlands 19 | NodesRadar
+  - vless-2078010080 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | FF13DC | MetaFetch
+  - 🇧🇬 Bulgaria 01 | NodesRadar
+  - vless-2103800431 | free-vpn-subscriptions
+  - CA 🇨🇦 | @Raydikalx | 00DD16 | MetaFetch
+  - 🇺🇸 United States 038 | NodesRadar
+  - vless-2008695044 | free-vpn-subscriptions
+  - 🇨🇦 47 | MetaFetch
+  - 🇳🇱 Netherlands 40 | NodesRadar
+  - vless-2149451213 | free-vpn-subscriptions
+  - 🇮🇷 135 | MetaFetch
+  - 🇫🇷 France 33 | NodesRadar
+  - vless-2149396354 | free-vpn-subscriptions
+  - 🇯🇵 24 | MetaFetch
+  - 🇯🇵 Japan 13 | NodesRadar
+  - vless-2150057956 | free-vpn-subscriptions
+  - 55 | MetaFetch
+  - 🇩🇪 Germany 01 | NodesRadar
+  - shadowsocks-2072887510 | free-vpn-subscriptions
+  - 79 | MetaFetch
+  - 🇺🇸 United States 103 | NodesRadar
+  - vless-1853341339 | free-vpn-subscriptions
+  - 🇺🇸 机场推荐-dafei.de 美国 15_IPV4 | MetaFetch
+  - 🇦🇹 Austria 01 | NodesRadar
+  - vless-1858136353 | free-vpn-subscriptions
+  - 🇷🇸RS_1|1.3MB/s | MetaFetch
+  - 🇺🇸 United States 039 | NodesRadar
+  - vless-2149356372 | free-vpn-subscriptions
+  - 🇺🇸 153 | MetaFetch
+  - 🇺🇸 United States 078 | NodesRadar
+  - vmess-2005630477 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 6AB77E | MetaFetch
+  - 🇺🇸 United States 080 | NodesRadar
+  - vmess-1961344253 | free-vpn-subscriptions
+  - 🇧🇷 巴西+V2CROSS.COM | MetaFetch
+  - 🇳🇱 Netherlands 16 | NodesRadar
+  - vmess-2078106132 | free-vpn-subscriptions
+  - 🇩🇪 101 | MetaFetch
+  - 🇺🇸 United States 093 | NodesRadar
+  - vmess-1975435113 | free-vpn-subscriptions
+  - 🇩🇪 德国+V2CROSS.COM | MetaFetch
+  - 🇨🇭 Switzerland 04 | NodesRadar
+  - vmess-2095953744 | free-vpn-subscriptions
+  - 🇭🇰 27 | MetaFetch
+  - 🇺🇸 United States 137 | NodesRadar
+  - vmess-2074194692 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 38E5C7 | MetaFetch
+  - 🇳🇱 Netherlands 01 | NodesRadar
+  - vmess-2095953784 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | B752E2 | MetaFetch
+  - 🇺🇸 United States 049 | NodesRadar
+  - vless-2150212483 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 7BB59B | MetaFetch
+  - 🇪🇸 Spain 01 | NodesRadar
+  - vmess-1973547983 | free-vpn-subscriptions
+  - 41 | MetaFetch
+  - 🇨🇦 Canada 01 | NodesRadar
+  - vmess-2149393371 | free-vpn-subscriptions
+  - 🇮🇳 103 | MetaFetch
+  - 🇨🇦 Canada 18 | NodesRadar
+  - vmess-1991166915 | free-vpn-subscriptions
+  - 56 | MetaFetch
+  - 🇳🇱 Netherlands 27 | NodesRadar
+  - vmess-2026844020 | free-vpn-subscriptions
+  - 80 | MetaFetch
+  - 🇺🇸 United States 010 | NodesRadar
+  - vmess-2102309802 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 96E9C3 | MetaFetch
+  - 🇨🇭 Switzerland 02 | NodesRadar
+  - vmess-2011485803 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 9298CE | MetaFetch
+  - 🇺🇸 United States 146 | NodesRadar
+  - vmess-1985247492 | free-vpn-subscriptions
+  - 🇫🇷 49 | MetaFetch
+  - 🇳🇱 Netherlands 54 | NodesRadar
+  - vmess-1973560054 | free-vpn-subscriptions
+  - 🇺🇸 158 | MetaFetch
+  - 🇺🇸 United States 138 | NodesRadar
+  - vmess-1973547978 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 14836B | MetaFetch
+  - 🇺🇸 United States 051 | NodesRadar
+  - vless-2149820694 | free-vpn-subscriptions
+  - 🇺🇸 130 | MetaFetch
+  - 🇬🇧 United Kingdom 13 | NodesRadar
+  - vless-1832691517 | free-vpn-subscriptions
+  - 🇩🇪 106 | MetaFetch
+  - 🇺🇸 United States 109 | NodesRadar
+  - vless-2149441474 | free-vpn-subscriptions
+  - 🇨🇦 95 | MetaFetch
+  - 🇺🇸 United States 071 | NodesRadar
+  - vless-2149940494 | free-vpn-subscriptions
+  - 69 | MetaFetch
+  - 🇺🇸 United States 036 | NodesRadar
+  - shadowsocks-1827145928 | free-vpn-subscriptions
+  - 🇬🇧 137 | MetaFetch
+  - 🇺🇸 United States 083 | NodesRadar
+  - vless-2149441457 | free-vpn-subscriptions
+  - 70 | MetaFetch
+  - 🇺🇸 United States 094 | NodesRadar
+  - shadowsocks-2072887489 | free-vpn-subscriptions
+  - 🇹🇼 166 | MetaFetch
+  - 🇺🇸 United States 031 | NodesRadar
+  - vless-2067640953 | free-vpn-subscriptions
+  - 🇸🇬 34 | MetaFetch
+  - 🇺🇸 United States 101 | NodesRadar
+  - shadowsocks-2072887480 | free-vpn-subscriptions
+  - 🇯🇵 31 | MetaFetch
+  - 🇺🇸 United States 156 | NodesRadar
+  - vless-2074119981 | free-vpn-subscriptions
+  - 🇯🇵 11 | MetaFetch
+  - 🇺🇸 United States 070 | NodesRadar
+  - vmess-1971566499 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 8E071B | MetaFetch
+  - 🇯🇵 Japan 14 | NodesRadar
+  - vmess-1985689498 | free-vpn-subscriptions
+  - 🇫🇷 161 | MetaFetch
+  - 🇩🇪 Germany 12 | NodesRadar
+  - vmess-2075847949 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 375870 | MetaFetch
+  - 🇩🇪 Germany 16 | NodesRadar
+  - vmess-2095953708 | free-vpn-subscriptions
+  - 165 | MetaFetch
+  - 🇯🇵 Japan 18 | NodesRadar
+  - vless-2149442879 | free-vpn-subscriptions
+  - 🇪🇪 爱沙尼亚+V2CROSS.COM | MetaFetch
+  - 🇺🇸 United States 188 | NodesRadar
+  - vless-2078010776 | free-vpn-subscriptions
+rules:
+- DOMAIN-SUFFIX,local,DIRECT
+- IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
+- IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
+- IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+- MATCH,PROXY
