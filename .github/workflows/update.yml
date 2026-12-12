@@ -16,7 +16,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,22 @@ jobs:
           python-version: "3.12"
       - name: Install dependencies
         run: pip install pyyaml
-      - name: Fetch, check and rebuild pool
+      - name: Download Mihomo core for node delay testing
+        run: |
+          url=$(curl -s https://api.github.com/repos/MetaCubeX/mihomo/releases/latest \
+            | grep -o 'https://[^"]*mihomo-linux-amd64-compatible-[^"]*\.gz' | head -1)
+          echo "Downloading $url"
+          curl -sL -o /tmp/mihomo.gz "$url"
+          gunzip -f /tmp/mihomo.gz
+          chmod +x /tmp/mihomo
+          /tmp/mihomo -v
+      - name: Fetch, delay-test and rebuild pool
+        env:
+          MIHOMO_BIN: /tmp/mihomo
+          REQUIRE_DELAY_TEST: "1"
+          MAX_NODES: "100"
+          TEST_CANDIDATES: "900"
+          DELAY_TIMEOUT_MS: "5000"
         run: python scripts/update_pool.py
       - name: Commit refreshed subscription files
         run: |
