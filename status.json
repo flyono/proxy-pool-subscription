@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-12 10:15:17",
-  "max_nodes": 300,
+  "updated_at": "2026-12-12 10:20:18",
+  "max_nodes": 100,
   "uri": {
     "sources": {
       "MetaFetch": 219,
@@ -11,14 +11,14 @@
     "errors": {},
     "unique": 2354,
     "with_endpoint": 2307,
-    "check_passed": 2249,
-    "kept": 300,
+    "check_passed": 2240,
+    "kept": 100,
     "schemes_kept": {
-      "vmess": 192,
-      "ss": 62,
-      "vless": 40,
-      "trojan": 6
-    }
+      "ss": 44,
+      "vmess": 48,
+      "vless": 8
+    },
+    "delay_verified": true
   },
   "clash": {
     "sources": {
@@ -30,13 +30,14 @@
     "errors": {},
     "unique": 1415,
     "with_endpoint": 1415,
-    "check_passed": 1359,
-    "kept": 300,
+    "check_passed": 1354,
+    "delay_tested": 900,
+    "delay_passed": 773,
+    "kept": 100,
     "types_kept": {
-      "vmess": 166,
-      "ss": 85,
-      "vless": 43,
-      "trojan": 6
+      "ss": 44,
+      "vmess": 48,
+      "vless": 8
     }
   }
 }

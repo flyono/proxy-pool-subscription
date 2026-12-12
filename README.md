@@ -1,8 +1,8 @@
 # Proxy Pool Subscription
 
 Daily updated proxy pool aggregated from publicly published node feeds,
-deduplicated and filtered by basic TCP reachability. Last update:
-**2026-12-12 10:15:17** (UTC).
+deduplicated and verified end to end with a Mihomo delay test. Last update:
+**2026-12-12 10:20:18** (UTC).
 
 ## Subscription links
 
@@ -15,14 +15,16 @@ Clash/Mihomo so the client re-tests nodes and picks a working one.
 
 ## Current pool
 
-- Clash/Mihomo nodes kept: 300 (check passed: 1359, unique seen: 1415)
-- Universal nodes kept: 300 (check passed: 2249, unique seen: 2354)
+- Clash/Mihomo nodes kept: 100 (delay-test passed: 773 of 900 tested, unique seen: 1415)
+- Universal nodes kept: 100 (check passed: 2240, unique seen: 2354)
 
 ## How it updates
 
 GitHub Actions runs `scripts/update_pool.py` once a day. The script fetches
 the public sources below, deduplicates nodes, checks TCP reachability,
-keeps the fastest 300 per format, and commits refreshed files.
+delay-tests candidates through a Mihomo core (a real HTTP request via
+each node), keeps up to 100 verified nodes, and commits refreshed
+files. Only nodes that actually carried traffic are published.
 
 Sources: MetaFetch, NodesRadar, awesome-vpn, free-vpn-subscriptions.
 
