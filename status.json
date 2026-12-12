@@ -1,42 +1,42 @@
 {
-  "updated_at": "2026-12-12 09:51:08",
+  "updated_at": "2026-12-12 10:15:17",
   "max_nodes": 300,
   "uri": {
     "sources": {
-      "MetaFetch": 233,
+      "MetaFetch": 219,
       "NodesRadar": 500,
       "awesome-vpn": 11,
-      "free-vpn-subscriptions": 1741
+      "free-vpn-subscriptions": 1747
     },
     "errors": {},
-    "unique": 2377,
-    "with_endpoint": 2330,
-    "check_passed": 2330,
+    "unique": 2354,
+    "with_endpoint": 2307,
+    "check_passed": 2249,
     "kept": 300,
     "schemes_kept": {
-      "ss": 109,
-      "vmess": 144,
-      "vless": 43,
-      "trojan": 4
+      "vmess": 192,
+      "ss": 62,
+      "vless": 40,
+      "trojan": 6
     }
   },
   "clash": {
     "sources": {
-      "MetaFetch": 238,
+      "MetaFetch": 224,
       "NodesRadar": 500,
       "awesome-vpn": 11,
-      "free-vpn-subscriptions": 1741
+      "free-vpn-subscriptions": 1747
     },
     "errors": {},
-    "unique": 1416,
-    "with_endpoint": 1416,
-    "check_passed": 1415,
+    "unique": 1415,
+    "with_endpoint": 1415,
+    "check_passed": 1359,
     "kept": 300,
     "types_kept": {
-      "ss": 131,
-      "vmess": 110,
-      "vless": 55,
-      "trojan": 4
+      "vmess": 166,
+      "ss": 85,
+      "vless": 43,
+      "trojan": 6
     }
   }
 }
