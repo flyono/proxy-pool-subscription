@@ -5,355 +5,30 @@ log-level: info
 ipv6: true
 proxies:
 - cipher: aes-256-gcm
-  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
+  name: '[ermaozi] 🇺🇸 美国 | USA #7 | 45ms | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 67.220.70.102
+  server: 167.88.62.69
   type: ss
-- name: 🇺🇸 United States 208 | NodesRadar
+- name: US 🇺🇸 | @Raydikalx | 1B1316 | MetaFetch
   type: ss
-  server: 79.110.53.169
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸 United States 197 | NodesRadar
-  type: ss
-  server: 79.110.54.250
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: 🇺🇸 163 | MetaFetch
-  server: 67.220.70.102
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: 🇺🇸 United States 177 | NodesRadar
-  type: ss
-  server: 107.151.182.253
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  sni: 138.199.35.219
-  tls: true
-  type: http
-- name: '[Eternity] 🇺🇸US-173.244.56.9-0189 | 105.997MB | 103ms | free-nodes'
-  server: 173.244.56.9
+  server: 108.181.88.2
   port: 443
-  type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.197
-  skip-cert-verify: true
-  tls: true
-  type: http
+  cipher: chacha20-ietf-poly1305
+  password: 6yzcGxLalx0T
   udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe | 154ms | free-nodes'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[zhuhaiuk] US - zhuhai.uk 03 | 140ms | free-nodes'
-  type: http
-  server: 138.199.35.216
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.201
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.207
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸 United States 184 | NodesRadar
-  type: ss
-  server: 107.151.182.197
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2074046704 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_688afc0c | 142ms | free-nodes'
-  port: 9002
-  server: 138.199.35.202
-  skip-cert-verify: true
-  sni: 138.199.35.202
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[ermaozi] 🇺🇸 美国 | USA 34 | 181ms | free-nodes'
-  server: 50.3.39.43
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.212
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2084632137 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.220
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms | free-nodes-cn'
-  type: http
-  server: 138.199.35.196
-  port: 9002
-  tls: true
-  skip-cert-verify: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  tls: true
-  type: http
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_49397860 | 157ms | free-nodes'
-  password: None
-  port: 9002
-  server: 138.199.35.211
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2171703811 | free-vpn-subscriptions
-  network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 50.3.39.43
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '[zhuhaiuk] US - zhuhai.uk 04 | 142ms | free-nodes'
-  type: http
-  server: 138.199.35.220
-  port: 9002
-  tls: true
-  sni: 138.199.35.220
-  skip-cert-verify: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_fbacd726 | 144ms | free-nodes'
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  server: 23.238.110.6
-  servername: apple.com
-  tls: true
-  type: vless
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_82663998 | 141ms | free-nodes'
-  password: None
-  port: 9002
-  server: 138.199.35.219
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: firefox
-  flow: xtls-rprx-vision
-  name: vless-2159042329 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_1509a4fc | 144ms | free-nodes'
-  port: 9002
-  server: 138.199.35.217
-  skip-cert-verify: true
-  sni: 138.199.35.217
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms | free-nodes-cn'
-  port: 9002
-  server: 138.199.35.200
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2158069844 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dc3dcee9 | 140ms | free-nodes'
-  port: 9002
-  server: 138.199.35.215
-  skip-cert-verify: true
-  sni: 138.199.35.215
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dea6206e | 145ms | free-nodes'
-  port: 9002
-  server: 138.199.35.198
-  skip-cert-verify: true
-  sni: 138.199.35.198
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_51603dae | 141ms | free-nodes'
-  port: 9002
-  server: 138.199.35.195
-  skip-cert-verify: true
-  sni: 138.199.35.195
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2073542179 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: vVI2d7f6Kor_qq5G9dj9Mgl3uzN0aN9EVndPbP3y5GY
-    short-id: 446efed1ff571486
-  server: 38.145.220.193
-  servername: www.cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 07a4351f-f5c8-4739-b70a-f76c08c9c9a0
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | 146ms | free-nodes'
-  port: 9002
-  server: 138.199.35.205
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_46bdd773 | 157ms | free-nodes'
-  password: None
-  port: 9002
-  server: 138.199.35.210
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
-  server: 173.232.182.123
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
+- alterId: 0
   cipher: auto
-  tls: true
-  skip-cert-verify: true
+  name: vmess-2171835950 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 173.232.182.168
   servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - name: '[ermaozi] 🇺🇸 美国 | USA 13 | 49ms | free-nodes'
   server: 173.232.182.168
   port: 11371
@@ -364,18 +39,9 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
-- alterId: 0
-  cipher: auto
-  name: vmess-2169310217 | free-vpn-subscriptions
-  network: tcp
-  port: 56536
-  server: 23.95.133.221
-  type: vmess
-  udp: true
-  uuid: 4bedfedb-dbf4-4326-f593-ad5e6f48b18a
-- name: '[ermaozi] 🇺🇸 美国 | USA 2 | 158ms | free-nodes'
-  server: 45.43.206.35
-  port: 1270
+- name: '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
+  server: 173.232.182.123
+  port: 11371
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -385,36 +51,28 @@ proxies:
   servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: vmess-2172268274 | free-vpn-subscriptions
+  name: vmess-2172268276 | free-vpn-subscriptions
   network: tcp
-  port: 1270
-  server: 45.43.206.35
+  port: 11371
+  server: 173.232.182.123
   servername: xmfhlpy.com
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #3 | 158ms | free-nodes'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.34.18
-  type: ss
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2170337390 | free-vpn-subscriptions
+- alterId: 0
+  cipher: auto
+  name: vmess-2172268263 | free-vpn-subscriptions
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.160
-  servername: cloudflare.com
+  port: 11371
+  server: 173.232.182.168
+  servername: xmfhlpy.com
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: vmess
   udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
   name: vmess-2171698322 | free-vpn-subscriptions
@@ -429,94 +87,33 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2171835947 | free-vpn-subscriptions
+  name: vmess-2020668323 | free-vpn-subscriptions
   network: tcp
   port: 1270
-  server: 45.43.206.35
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  server: 38.128.66.212
+  servername: <nil>
+  skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
-  port: 56536
-  server: 23.95.133.221
-  type: vmess
-  uuid: 4bedfedb-dbf4-4326-f593-ad5e6f48b18a
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2171132261 | free-vpn-subscriptions
+  name: vmess-2173690049 | free-vpn-subscriptions
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 45.43.206.160
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms | free-nodes-cn'
-  port: 443
-  server: 172.64.69.89
+  port: 11371
+  server: 173.232.182.123
   skip-cert-verify: true
-  sub_tag: K001-260618
   tls: true
-  type: http
+  type: vmess
   udp: true
-  x-toolall-mihomo: true
-- name: 🇺🇸 United States 193 | NodesRadar
-  type: ss
-  server: 107.155.57.11
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - cipher: aes-256-gcm
-  name: shadowsocks-2170321882 | free-vpn-subscriptions
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #8 | 144ms | free-nodes'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 176.116.34.18
+  server: 142.214.215.218
   type: ss
-  udp: true
-- name: 🇺🇸 United States 204 | NodesRadar
-  type: ss
-  server: 107.155.57.51
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
-- name: '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
-  server: 66.163.114.236
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2170288700 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 1_CSS7nA3U8kSSv58ByLZ00QiWviEabgHdH6KpjwBTs
-    short-id: b53f8b8c
-  server: 23.238.110.6
-  servername: apple.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 052ff513-0ecd-42cd-b724-190fb42c67b4
-- name: 🇺🇸 United States 209 | NodesRadar
-  type: ss
-  server: 23.251.121.242
-  port: 8080
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  udp: true
 - name: US 🇺🇸 | @Raydikalx | A59232 | MetaFetch
   type: ss
   server: 66.163.114.236
@@ -524,168 +121,259 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1977007555 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 169.197.142.68
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: shadowsocks-2172055637 | free-vpn-subscriptions
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 172.111.36.27
-  type: ss
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1973547992 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 169.197.142.68
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: shadowsocks-2172055639 | free-vpn-subscriptions
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 38.22.17.130
-  type: ss
-  udp: true
-- cipher: aes-256-gcm
-  name: shadowsocks-2171698319 | free-vpn-subscriptions
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 68.67.199.108
-  type: ss
-  udp: true
-- name: 🇺🇸 United States [GH:barry-far/V2ray-config] | awesome-vpn
-  type: ss
-  server: 47.77.202.107
-  port: 443
-  password: amazonskr05
-  cipher: aes-256-cfb
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-1961366587 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 169.197.142.68
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
-  server: 172.111.36.189
+- name: 🇺🇸 189 | MetaFetch
+  server: 142.214.215.218
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: US 🇺🇸 | @Raydikalx | EED7AC | MetaFetch
-  type: ss
-  server: 162.251.61.239
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | 85ms | free-nodes'
-  port: 443
-  server: 172.64.68.89
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  tls: true
-  type: http
-  udp: true
-  x-toolall-mihomo: true
-- name: US 🇺🇸 | @Raydikalx | 942B43 | MetaFetch
-  type: ss
-  server: 199.189.85.67
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
-  server: 199.189.85.67
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: '[ermaozi] ProxyPool | 🇺🇸 美国 | USA | 94ms | free-nodes'
   server: 68.67.199.108
   port: 19999
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- client-fingerprint: chrome
-  flow: xtls-rprx-vision
-  name: vless-2168930166 | free-vpn-subscriptions
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: 0W0qZu1-eOksQDK3kM8pcea-UzJNR4hRBY0XkPLNy2E
-    short-id: d1c51c91c8878dc1
-  server: 173.249.207.201
-  servername: aws.amazon.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 5d35fcae-4237-4793-a486-9d10288e2e88
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #8 | 144ms | free-nodes'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
+  server: 66.163.114.236
   port: 19999
-  server: 142.214.215.218
   type: ss
-- name: US 🇺🇸 | @Raydikalx | 3AFA33 | MetaFetch
-  type: ss
-  server: 149.40.57.138
-  port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
-  type: ss
-  server: 137.184.89.151
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - alterId: 0
   cipher: auto
-  name: vmess-2170487022 | free-vpn-subscriptions
+  name: vmess-2173690040 | free-vpn-subscriptions
   network: tcp
   port: 11371
-  server: 68.67.199.87
-  servername: xmfhlpy.com
+  server: 173.232.182.168
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 United States 097 | NodesRadar
+  type: vmess
+  server: 38.64.138.187
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: vmess-2170086444 | free-vpn-subscriptions
+  name: vmess-1973560065 | free-vpn-subscriptions
   network: tcp
-  port: 11371
-  server: 68.67.199.132
+  port: 1270
+  server: 38.128.66.212
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 7368FA | MetaFetch
+  type: ss
+  server: 38.22.17.130
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2172055613 | free-vpn-subscriptions
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 199.189.85.67
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2170296382 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 142.214.215.218
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: vless
+  name: '[free18] 🇺🇸_美国 (8) | 216ms | free-nodes'
+  server: 142.214.215.218
+  port: 52014
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  udp: true
+  tls: true
+  servername: cloudflare.com
+  sni: cloudflare.com
+  skip-cert-verify: false
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- name: '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 109ms | free-nodes'
+  server: 172.111.36.27
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
+  server: 172.111.36.189
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: none
+  name: vmess-2169333640 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 United States 126 | NodesRadar
+  type: ss
+  server: 149.40.57.138
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- cipher: aes-256-gcm
+  name: shadowsocks-2172650402 | free-vpn-subscriptions
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.71.124
+  type: ss
+  udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2125529137 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 7pnL_m6XftDfRH5Lue-2zI1a0XWg-xcQd5F8m5lqChg
+    short-id: d5f348390b201e86
+  server: 207.244.243.12
+  servername: www.cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: a33f9fb8-51bb-46d0-8d3a-6b54fdc15943
+- client-fingerprint: firefox
+  name: vless-2171237891 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- name: '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
+  server: 199.189.85.67
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- cipher: aes-256-gcm
+  name: shadowsocks-2174233248 | free-vpn-subscriptions
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 207.210.125.27
+  type: ss
+  udp: true
+- client-fingerprint: random
+  name: vless-2114223946 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- name: 🇺🇸 United States 068 | NodesRadar
+  type: vmess
+  server: 38.128.66.212
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- name: '[Eternity] 🇨🇦CA-137.184.174.93-5709 | 52.493MB | 265ms | free-nodes'
+  server: 137.184.174.93
+  port: 8080
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2170687058 | free-vpn-subscriptions
+  network: tcp
+  port: 52014
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  server: 142.214.215.218
+  servername: cloudflare.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- alterId: 0
+  cipher: auto
+  name: vmess-2170436464 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 157.254.251.17
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-1988819784 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 38.128.66.212
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: safari
+  flow: xtls-rprx-vision
+  name: vless-2115983729 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: 6f45-R8BVMbqU6BUjTTw-edUuD-Ec3IFVu9jlL-f-ng
+    short-id: 93923204863bd5bd
+  server: 154.40.137.87
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48b0e993-c3a4-4f7e-a771-36c64095fb0e
 - alterId: 0
   cipher: auto
   name: vmess-2170194625 | free-vpn-subscriptions
@@ -698,49 +386,24 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- client-fingerprint: random
-  flow: xtls-rprx-vision
-  name: vless-2171899095 | free-vpn-subscriptions
+- alterId: 0
+  cipher: auto
+  name: vmess-2173411039 | free-vpn-subscriptions
   network: tcp
-  port: 52014
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  server: 169.197.142.126
-  servername: cloudflare.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-- name: US 🇺🇸 | @Raydikalx | 60798F | MetaFetch
-  type: ss
-  server: 23.154.136.130
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- name: '[Eternity] 🇺🇸US-38.22.17.219-0191 | 67.1MB | 103ms | free-nodes'
-  server: 38.22.17.219
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: '[roosterkid] 🇺🇸[openproxylist.com] vless-US | 2449ms | free-nodes'
-  type: vless
-  server: 47.77.239.41
-  port: 443
-  uuid: cb42c4e1-bf58-4236-b2ca-80683b1f2562
-  encryption: none
-  tls: true
-  servername: 47.77.239.41
+  port: 1270
+  server: 68.67.199.134
+  servername: xmfhlpy.com
   skip-cert-verify: true
-  flow: xtls-rprx-vision
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2170194611 | free-vpn-subscriptions
+  name: vmess-2170064716 | free-vpn-subscriptions
   network: tcp
   port: 1270
-  server: 68.67.199.125
+  server: 68.67.199.134
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -749,34 +412,217 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2170393408 | free-vpn-subscriptions
-  network: tcp
-  port: 11371
-  server: 68.67.199.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2170194558 | free-vpn-subscriptions
-  network: tcp
-  port: 11371
-  server: 68.67.199.87
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2170194562 | free-vpn-subscriptions
+  name: vmess-2170487009 | free-vpn-subscriptions
   network: tcp
   port: 1270
-  server: 68.67.199.116
+  server: 178.93.212.125
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2171503218 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 68.67.199.134
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: chrome
+  name: vless-2169375107 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- name: '[ermaozi] 🇺🇸 美国 | USA 32 | 121ms | free-nodes'
+  server: 38.107.226.88
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- alterId: 0
+  cipher: auto
+  name: vmess-2170486979 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 178.93.212.98
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170487033 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2171045196 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 68.67.199.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: '[ermaozi] 🇺🇸 美国 | USA 23 | 223ms | free-nodes'
+  server: 139.64.165.146
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: '[Eternity] 🇺🇸US-172.111.38.72-0212 | 76.807MB | 131ms | free-nodes'
+  server: 172.111.38.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- client-fingerprint: safari
+  name: vless-2093600122 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- cipher: aes-256-gcm
+  name: shadowsocks-2172650366 | free-vpn-subscriptions
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.121.43.119
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2170288703 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 68.67.199.134
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | E2EDF3 | MetaFetch
+  type: ss
+  server: 173.244.56.9
+  port: 443
+  cipher: aes-128-gcm
+  password: shadowsocks
+  udp: true
+- type: vmess
+  name: '[free18] 🇺🇸_美国 (3) | 119ms | free-nodes'
+  server: 68.67.199.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (26) | 211ms | free-nodes'
+  server: 178.93.212.114
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: vmess-1967807499 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.61.46
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170194547 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 178.93.212.132
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2171045224 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 178.93.212.78
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 134 | MetaFetch
+  server: www.wto.org
+  port: 8443
+  type: trojan
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2173422179 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.60.11
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -795,80 +641,298 @@ proxies:
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2171904394 | free-vpn-subscriptions
-  network: tcp
-  port: 11371
-  server: 68.67.199.105
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+- name: '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 12 | 142ms | free-nodes'
+  server: 38.121.43.235
+  port: 1270
   type: vmess
-  udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #2 | 222ms | free-nodes'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 176.116.32.18
-  type: ss
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - alterId: 0
   cipher: auto
-  name: vmess-2170487029 | free-vpn-subscriptions
+  name: vmess-2172707209 | free-vpn-subscriptions
   network: tcp
   port: 1270
-  server: 68.67.199.125
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: US 🇺🇸 | @Raydikalx | D21D43 | MetaFetch
-  type: ss
-  server: 62.169.132.209
-  port: 19999
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
-- alterId: 0
-  cipher: auto
-  name: vmess-2170288702 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 68.67.199.35
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2170064752 | free-vpn-subscriptions
-  network: tcp
-  port: 11371
-  server: 68.67.199.105
+  server: 139.64.165.146
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇺🇸 United States 150 | NodesRadar
+- alterId: 0
+  cipher: auto
+  name: vmess-2170064698 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 68.67.199.107
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: shadowsocks-2172650359 | free-vpn-subscriptions
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.71.53
+  type: ss
+  udp: true
+- name: 🇺🇸 United States 213 | NodesRadar
+  type: ss
+  server: 107.151.182.253
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
+  type: ss
+  server: 137.184.89.151
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- client-fingerprint: safari
+  name: vless-2170285625 | free-vpn-subscriptions
+  network: tcp
+  port: 2053
+  reality-opts:
+    public-key: uJFFIQoLQDAx8qUhwptf0Z1ZyO6qukNTo9b1asj1Wk0
+    short-id: 792f4a18f25a3fdb
+  server: 74.208.55.79
+  servername: www.apple.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: b52f332a-b1d6-4f65-bfd2-3c3568f68ca0
+- alterId: 0
+  cipher: auto
+  name: vmess-2170486970 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 178.93.212.24
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2172650355 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 162.251.60.11
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170487008 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 178.93.212.71
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2172707211 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 68.67.199.6
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2170486977 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 68.67.199.107
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: vless-2168855400 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  servername: www.python.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 67.220.70.102
+  type: ss
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (8) | 230ms | free-nodes'
+  server: 178.93.212.195
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (28) | 210ms | free-nodes'
+  server: 178.93.212.24
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (11) | 211ms | free-nodes'
+  server: 178.93.212.123
+  port: 11371
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: US 🇺🇸 | @Raydikalx | FBA719 | MetaFetch
+  server: 149.248.20.98
+  port: 443
+  type: vmess
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: 149.248.20.98
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: vmess-2172650398 | free-vpn-subscriptions
+  network: tcp
+  port: 1270
+  server: 66.163.114.233
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: vmess-2163401024 | free-vpn-subscriptions
+  network: tcp
+  port: 18000
+  server: 134.195.196.211
+  type: vmess
+  udp: true
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (27) | 214ms | free-nodes'
+  server: 178.93.212.116
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇸 United States 183 | NodesRadar
+  type: ss
+  server: 138.199.42.68
+  port: 8080
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  udp: true
+- name: '[Eternity] 🇺🇸US-173.244.56.6-0172 | 64.144MB | 98ms | free-nodes'
+  server: 173.244.56.6
+  port: 443
+  type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+- type: vmess
+  name: '[free18] 🇨🇦_加拿大 (5) | 215ms | free-nodes'
+  server: 178.93.212.71
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
+- alterId: 0
+  cipher: auto
+  name: vmess-2170194576 | free-vpn-subscriptions
+  network: tcp
+  port: 11371
+  server: 178.93.212.195
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: 🇺🇸 United States 064 | NodesRadar
   type: ss
   server: 38.91.107.57
   port: 19999
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- client-fingerprint: random
+  flow: xtls-rprx-vision
+  name: vless-2171701680 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  servername: www.python.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
 - alterId: 0
   cipher: auto
-  name: vmess-2170194633 | free-vpn-subscriptions
+  name: vmess-2170240989 | free-vpn-subscriptions
   network: tcp
   port: 11371
-  server: 68.67.199.114
+  server: 178.93.212.132
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
@@ -877,65 +941,98 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
 - alterId: 0
   cipher: auto
-  name: vmess-2032477946 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 169.197.142.68
-  servername: <nil>
-  skip-cert-verify: true
-  tls: true
-  type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- alterId: 0
-  cipher: auto
-  name: vmess-2170116050 | free-vpn-subscriptions
+  name: vmess-2171045252 | free-vpn-subscriptions
   network: tcp
   port: 11371
-  server: 68.67.199.78
+  server: 178.93.212.96
   servername: xmfhlpy.com
   skip-cert-verify: false
   tls: true
   type: vmess
   udp: true
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- name: US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  type: ss
+  server: 172.111.38.72
+  port: 19999
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
+- name: US 🇺🇸 | @Raydikalx | 7DD95C | MetaFetch
+  server: 149.248.20.98
+  port: 443
+  type: vmess
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  udp: true
+- client-fingerprint: chrome
+  name: vless-2169880954 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4
+    short-id: bec997b2f7
+  server: 5.161.16.83
+  servername: www.oracle.com
+  tls: true
+  type: vless
+  udp: true
+  uuid: d2147855-9cea-445e-9e04-16e29f5cdbdb
+- client-fingerprint: chrome
+  flow: xtls-rprx-vision
+  name: vless-2173468988 | free-vpn-subscriptions
+  network: tcp
+  port: 443
+  reality-opts:
+    public-key: IYPQm99cxRVVB_mrSBDHwfcuuCLBN0VtBmVf7Ad8Gjk
+    short-id: f79125b987dc2e81
+  server: 5.161.29.23
+  servername: www.python.org
+  tls: true
+  type: vless
+  udp: true
+  uuid: cdb5ab76-8610-45d9-b22d-dbb351e2b135
 - alterId: 0
   cipher: auto
-  name: vmess-2001708621 | free-vpn-subscriptions
-  network: tcp
-  port: 1270
-  server: 23.150.152.65
-  servername: xmfhlpy.com
-  skip-cert-verify: true
-  tls: true
+  name: '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
+  port: 56536
+  server: 23.95.133.221
   type: vmess
+  uuid: 4bedfedb-dbf4-4326-f593-ad5e6f48b18a
+- name: CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  server: 134.195.196.211
+  port: 18000
+  type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  tls: false
+  sni: 134.195.196.211
   udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- name: 🇯🇵 68 | MetaFetch
-  server: 8.216.9.42
-  port: 5555
+- name: 🇺🇸 191 | MetaFetch
+  server: 67.220.70.102
+  port: 19999
   type: ss
   cipher: aes-256-gcm
-  password: '123456'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
+- cipher: aes-256-gcm
+  name: '[ermaozi] 🇺🇸 美国 | USA #11 | 114ms | free-nodes'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.154.136.130
+  type: ss
 - alterId: 0
   cipher: auto
-  name: vmess-2170194634 | free-vpn-subscriptions
-  network: tcp
-  port: 11371
-  server: 68.67.199.105
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-  tls: true
+  name: '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_2bae9cfa | 3417ms | free-nodes'
+  port: 443
+  server: 149.248.20.98
   type: vmess
-  udp: true
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-- cipher: aes-256-gcm
-  name: '[ermaozi] 🏳[www.v2nodes.com] ss- #9 | 2139ms | free-nodes'
-  password: '123456'
-  port: 5555
-  server: 8.216.18.170
-  type: ss
+  uuid: a18814d7-0789-4716-812a-8fba3e829ce1
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -943,211 +1040,211 @@ proxy-groups:
   interval: 300
   tolerance: 50
   proxies:
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
-  - 🇺🇸 United States 208 | NodesRadar
-  - 🇺🇸 United States 197 | NodesRadar
-  - 🇺🇸 163 | MetaFetch
-  - 🇺🇸 United States 177 | NodesRadar
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms | free-nodes-cn'
-  - '[Eternity] 🇺🇸US-173.244.56.9-0189 | 105.997MB | 103ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe | 154ms | free-nodes'
-  - '[zhuhaiuk] US - zhuhai.uk 03 | 140ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms | free-nodes-cn'
-  - 🇺🇸 United States 184 | NodesRadar
-  - vless-2074046704 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_688afc0c | 142ms | free-nodes'
-  - '[ermaozi] 🇺🇸 美国 | USA 34 | 181ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms | free-nodes-cn'
-  - vless-2084632137 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms | free-nodes-cn'
-  - '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_49397860 | 157ms | free-nodes'
-  - vless-2171703811 | free-vpn-subscriptions
-  - '[zhuhaiuk] US - zhuhai.uk 04 | 142ms | free-nodes'
-  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_fbacd726 | 144ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_82663998 | 141ms | free-nodes'
-  - vless-2159042329 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_1509a4fc | 144ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms | free-nodes-cn'
-  - vless-2158069844 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dc3dcee9 | 140ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dea6206e | 145ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_51603dae | 141ms | free-nodes'
-  - vless-2073542179 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | 146ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_46bdd773 | 157ms | free-nodes'
-  - '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA #7 | 45ms | free-nodes'
+  - US 🇺🇸 | @Raydikalx | 1B1316 | MetaFetch
+  - vmess-2171835950 | free-vpn-subscriptions
   - '[ermaozi] 🇺🇸 美国 | USA 13 | 49ms | free-nodes'
-  - vmess-2169310217 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸 美国 | USA 2 | 158ms | free-nodes'
-  - vmess-2172268274 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #3 | 158ms | free-nodes'
-  - vless-2170337390 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
+  - vmess-2172268276 | free-vpn-subscriptions
+  - vmess-2172268263 | free-vpn-subscriptions
   - vmess-2171698322 | free-vpn-subscriptions
-  - vmess-2171835947 | free-vpn-subscriptions
-  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
-  - vless-2171132261 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms | free-nodes-cn'
-  - 🇺🇸 United States 193 | NodesRadar
-  - shadowsocks-2170321882 | free-vpn-subscriptions
-  - 🇺🇸 United States 204 | NodesRadar
-  - '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
-  - vless-2170288700 | free-vpn-subscriptions
-  - 🇺🇸 United States 209 | NodesRadar
-  - US 🇺🇸 | @Raydikalx | A59232 | MetaFetch
-  - vmess-1977007555 | free-vpn-subscriptions
-  - shadowsocks-2172055637 | free-vpn-subscriptions
-  - vmess-1973547992 | free-vpn-subscriptions
-  - shadowsocks-2172055639 | free-vpn-subscriptions
-  - shadowsocks-2171698319 | free-vpn-subscriptions
-  - 🇺🇸 United States [GH:barry-far/V2ray-config] | awesome-vpn
-  - vmess-1961366587 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | EED7AC | MetaFetch
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | 85ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | 942B43 | MetaFetch
-  - '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
-  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA | 94ms | free-nodes'
-  - vless-2168930166 | free-vpn-subscriptions
+  - vmess-2020668323 | free-vpn-subscriptions
+  - vmess-2173690049 | free-vpn-subscriptions
   - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #8 | 144ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | 3AFA33 | MetaFetch
-  - US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
-  - vmess-2170487022 | free-vpn-subscriptions
-  - vmess-2170086444 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | A59232 | MetaFetch
+  - 🇺🇸 189 | MetaFetch
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA | 94ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
+  - vmess-2173690040 | free-vpn-subscriptions
+  - 🇺🇸 United States 097 | NodesRadar
+  - vmess-1973560065 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 7368FA | MetaFetch
+  - shadowsocks-2172055613 | free-vpn-subscriptions
+  - vless-2170296382 | free-vpn-subscriptions
+  - '[free18] 🇺🇸_美国 (8) | 216ms | free-nodes'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 109ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
+  - vmess-2169333640 | free-vpn-subscriptions
+  - 🇺🇸 United States 126 | NodesRadar
+  - shadowsocks-2172650402 | free-vpn-subscriptions
+  - vless-2125529137 | free-vpn-subscriptions
+  - vless-2171237891 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
+  - shadowsocks-2174233248 | free-vpn-subscriptions
+  - vless-2114223946 | free-vpn-subscriptions
+  - 🇺🇸 United States 068 | NodesRadar
+  - '[Eternity] 🇨🇦CA-137.184.174.93-5709 | 52.493MB | 265ms | free-nodes'
+  - vless-2170687058 | free-vpn-subscriptions
+  - vmess-2170436464 | free-vpn-subscriptions
+  - vmess-1988819784 | free-vpn-subscriptions
+  - vless-2115983729 | free-vpn-subscriptions
   - vmess-2170194625 | free-vpn-subscriptions
-  - vless-2171899095 | free-vpn-subscriptions
-  - US 🇺🇸 | @Raydikalx | 60798F | MetaFetch
-  - '[Eternity] 🇺🇸US-38.22.17.219-0191 | 67.1MB | 103ms | free-nodes'
-  - '[roosterkid] 🇺🇸[openproxylist.com] vless-US | 2449ms | free-nodes'
-  - vmess-2170194611 | free-vpn-subscriptions
-  - vmess-2170393408 | free-vpn-subscriptions
-  - vmess-2170194558 | free-vpn-subscriptions
-  - vmess-2170194562 | free-vpn-subscriptions
+  - vmess-2173411039 | free-vpn-subscriptions
+  - vmess-2170064716 | free-vpn-subscriptions
+  - vmess-2170487009 | free-vpn-subscriptions
+  - vmess-2171503218 | free-vpn-subscriptions
+  - vless-2169375107 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 32 | 121ms | free-nodes'
+  - vmess-2170486979 | free-vpn-subscriptions
+  - vmess-2170487033 | free-vpn-subscriptions
+  - vmess-2171045196 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 23 | 223ms | free-nodes'
+  - '[Eternity] 🇺🇸US-172.111.38.72-0212 | 76.807MB | 131ms | free-nodes'
+  - vless-2093600122 | free-vpn-subscriptions
+  - shadowsocks-2172650366 | free-vpn-subscriptions
+  - vmess-2170288703 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | E2EDF3 | MetaFetch
+  - '[free18] 🇺🇸_美国 (3) | 119ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (26) | 211ms | free-nodes'
+  - vmess-1967807499 | free-vpn-subscriptions
+  - vmess-2170194547 | free-vpn-subscriptions
+  - vmess-2171045224 | free-vpn-subscriptions
+  - 134 | MetaFetch
+  - vmess-2173422179 | free-vpn-subscriptions
   - vmess-2170288695 | free-vpn-subscriptions
-  - vmess-2171904394 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #2 | 222ms | free-nodes'
-  - vmess-2170487029 | free-vpn-subscriptions
-  - US 🇺🇸 | @Raydikalx | D21D43 | MetaFetch
-  - vmess-2170288702 | free-vpn-subscriptions
-  - vmess-2170064752 | free-vpn-subscriptions
-  - 🇺🇸 United States 150 | NodesRadar
-  - vmess-2170194633 | free-vpn-subscriptions
-  - vmess-2032477946 | free-vpn-subscriptions
-  - vmess-2170116050 | free-vpn-subscriptions
-  - vmess-2001708621 | free-vpn-subscriptions
-  - 🇯🇵 68 | MetaFetch
-  - vmess-2170194634 | free-vpn-subscriptions
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #9 | 2139ms | free-nodes'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 12 | 142ms | free-nodes'
+  - vmess-2172707209 | free-vpn-subscriptions
+  - vmess-2170064698 | free-vpn-subscriptions
+  - shadowsocks-2172650359 | free-vpn-subscriptions
+  - 🇺🇸 United States 213 | NodesRadar
+  - US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
+  - vless-2170285625 | free-vpn-subscriptions
+  - vmess-2170486970 | free-vpn-subscriptions
+  - vmess-2172650355 | free-vpn-subscriptions
+  - vmess-2170487008 | free-vpn-subscriptions
+  - vmess-2172707211 | free-vpn-subscriptions
+  - vmess-2170486977 | free-vpn-subscriptions
+  - vless-2168855400 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (8) | 230ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (28) | 210ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (11) | 211ms | free-nodes'
+  - US 🇺🇸 | @Raydikalx | FBA719 | MetaFetch
+  - vmess-2172650398 | free-vpn-subscriptions
+  - vmess-2163401024 | free-vpn-subscriptions
+  - '[free18] 🇨🇦_加拿大 (27) | 214ms | free-nodes'
+  - 🇺🇸 United States 183 | NodesRadar
+  - '[Eternity] 🇺🇸US-173.244.56.6-0172 | 64.144MB | 98ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (5) | 215ms | free-nodes'
+  - vmess-2170194576 | free-vpn-subscriptions
+  - 🇺🇸 United States 064 | NodesRadar
+  - vless-2171701680 | free-vpn-subscriptions
+  - vmess-2170240989 | free-vpn-subscriptions
+  - vmess-2171045252 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  - US 🇺🇸 | @Raydikalx | 7DD95C | MetaFetch
+  - vless-2169880954 | free-vpn-subscriptions
+  - vless-2173468988 | free-vpn-subscriptions
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
+  - CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  - 🇺🇸 191 | MetaFetch
+  - '[ermaozi] 🇺🇸 美国 | USA #11 | 114ms | free-nodes'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_2bae9cfa | 3417ms | free-nodes'
 - name: PROXY
   type: select
   proxies:
   - AUTO
   - DIRECT
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
-  - 🇺🇸 United States 208 | NodesRadar
-  - 🇺🇸 United States 197 | NodesRadar
-  - 🇺🇸 163 | MetaFetch
-  - 🇺🇸 United States 177 | NodesRadar
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_c6a884b6 | 1209ms | free-nodes-cn'
-  - '[Eternity] 🇺🇸US-173.244.56.9-0189 | 105.997MB | 103ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_6572aef9 | 3797ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cf54b49d | 2251ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_df2b9dfe | 154ms | free-nodes'
-  - '[zhuhaiuk] US - zhuhai.uk 03 | 140ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_ef719ce8 | 2094ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_e00ef38c | 1415ms | free-nodes-cn'
-  - 🇺🇸 United States 184 | NodesRadar
-  - vless-2074046704 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_688afc0c | 142ms | free-nodes'
-  - '[ermaozi] 🇺🇸 美国 | USA 34 | 181ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_7b64c972 | 2180ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_5c54615b | 2873ms | free-nodes-cn'
-  - vless-2084632137 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_847f2db1 | 2058ms | free-nodes-cn'
-  - '[zhuhaiuk] US - zhuhai.uk 02 | 2064ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_4e5e3974 | 1481ms | free-nodes-cn'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_49397860 | 157ms | free-nodes'
-  - vless-2171703811 | free-vpn-subscriptions
-  - '[zhuhaiuk] US - zhuhai.uk 04 | 142ms | free-nodes'
-  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_fbacd726 | 144ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩📺]_dokng.com_82663998 | 141ms | free-nodes'
-  - vless-2159042329 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_1509a4fc | 144ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_cc9cfe69 | 1194ms | free-nodes-cn'
-  - vless-2158069844 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dc3dcee9 | 140ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_dea6206e | 145ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_51603dae | 141ms | free-nodes'
-  - vless-2073542179 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_72b8fb82 | 146ms | free-nodes'
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🧩🎵]_dokng.com_46bdd773 | 157ms | free-nodes'
-  - '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA #7 | 45ms | free-nodes'
+  - US 🇺🇸 | @Raydikalx | 1B1316 | MetaFetch
+  - vmess-2171835950 | free-vpn-subscriptions
   - '[ermaozi] 🇺🇸 美国 | USA 13 | 49ms | free-nodes'
-  - vmess-2169310217 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸 美国 | USA 2 | 158ms | free-nodes'
-  - vmess-2172268274 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #3 | 158ms | free-nodes'
-  - vless-2170337390 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 39 | 50ms | free-nodes'
+  - vmess-2172268276 | free-vpn-subscriptions
+  - vmess-2172268263 | free-vpn-subscriptions
   - vmess-2171698322 | free-vpn-subscriptions
-  - vmess-2171835947 | free-vpn-subscriptions
-  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
-  - vless-2171132261 | free-vpn-subscriptions
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_628285b8 | 1691ms | free-nodes-cn'
-  - 🇺🇸 United States 193 | NodesRadar
-  - shadowsocks-2170321882 | free-vpn-subscriptions
-  - 🇺🇸 United States 204 | NodesRadar
-  - '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
-  - vless-2170288700 | free-vpn-subscriptions
-  - 🇺🇸 United States 209 | NodesRadar
-  - US 🇺🇸 | @Raydikalx | A59232 | MetaFetch
-  - vmess-1977007555 | free-vpn-subscriptions
-  - shadowsocks-2172055637 | free-vpn-subscriptions
-  - vmess-1973547992 | free-vpn-subscriptions
-  - shadowsocks-2172055639 | free-vpn-subscriptions
-  - shadowsocks-2171698319 | free-vpn-subscriptions
-  - 🇺🇸 United States [GH:barry-far/V2ray-config] | awesome-vpn
-  - vmess-1961366587 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | EED7AC | MetaFetch
-  - '[freeSub] D🔴🇺🇸hos[🤖💬🔮🧩]_dokng.com_d16eb79e | 85ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | 942B43 | MetaFetch
-  - '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
-  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA | 94ms | free-nodes'
-  - vless-2168930166 | free-vpn-subscriptions
+  - vmess-2020668323 | free-vpn-subscriptions
+  - vmess-2173690049 | free-vpn-subscriptions
   - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #8 | 144ms | free-nodes'
-  - US 🇺🇸 | @Raydikalx | 3AFA33 | MetaFetch
-  - US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
-  - vmess-2170487022 | free-vpn-subscriptions
-  - vmess-2170086444 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | A59232 | MetaFetch
+  - 🇺🇸 189 | MetaFetch
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA | 94ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA 37 | 178ms | free-nodes'
+  - vmess-2173690040 | free-vpn-subscriptions
+  - 🇺🇸 United States 097 | NodesRadar
+  - vmess-1973560065 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 7368FA | MetaFetch
+  - shadowsocks-2172055613 | free-vpn-subscriptions
+  - vless-2170296382 | free-vpn-subscriptions
+  - '[free18] 🇺🇸_美国 (8) | 216ms | free-nodes'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 5 | 109ms | free-nodes'
+  - '[ermaozi] 🇺🇸 美国 | USA 36 | 111ms | free-nodes'
+  - vmess-2169333640 | free-vpn-subscriptions
+  - 🇺🇸 United States 126 | NodesRadar
+  - shadowsocks-2172650402 | free-vpn-subscriptions
+  - vless-2125529137 | free-vpn-subscriptions
+  - vless-2171237891 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 15 | 154ms | free-nodes'
+  - shadowsocks-2174233248 | free-vpn-subscriptions
+  - vless-2114223946 | free-vpn-subscriptions
+  - 🇺🇸 United States 068 | NodesRadar
+  - '[Eternity] 🇨🇦CA-137.184.174.93-5709 | 52.493MB | 265ms | free-nodes'
+  - vless-2170687058 | free-vpn-subscriptions
+  - vmess-2170436464 | free-vpn-subscriptions
+  - vmess-1988819784 | free-vpn-subscriptions
+  - vless-2115983729 | free-vpn-subscriptions
   - vmess-2170194625 | free-vpn-subscriptions
-  - vless-2171899095 | free-vpn-subscriptions
-  - US 🇺🇸 | @Raydikalx | 60798F | MetaFetch
-  - '[Eternity] 🇺🇸US-38.22.17.219-0191 | 67.1MB | 103ms | free-nodes'
-  - '[roosterkid] 🇺🇸[openproxylist.com] vless-US | 2449ms | free-nodes'
-  - vmess-2170194611 | free-vpn-subscriptions
-  - vmess-2170393408 | free-vpn-subscriptions
-  - vmess-2170194558 | free-vpn-subscriptions
-  - vmess-2170194562 | free-vpn-subscriptions
+  - vmess-2173411039 | free-vpn-subscriptions
+  - vmess-2170064716 | free-vpn-subscriptions
+  - vmess-2170487009 | free-vpn-subscriptions
+  - vmess-2171503218 | free-vpn-subscriptions
+  - vless-2169375107 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 32 | 121ms | free-nodes'
+  - vmess-2170486979 | free-vpn-subscriptions
+  - vmess-2170487033 | free-vpn-subscriptions
+  - vmess-2171045196 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸 美国 | USA 23 | 223ms | free-nodes'
+  - '[Eternity] 🇺🇸US-172.111.38.72-0212 | 76.807MB | 131ms | free-nodes'
+  - vless-2093600122 | free-vpn-subscriptions
+  - shadowsocks-2172650366 | free-vpn-subscriptions
+  - vmess-2170288703 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | E2EDF3 | MetaFetch
+  - '[free18] 🇺🇸_美国 (3) | 119ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (26) | 211ms | free-nodes'
+  - vmess-1967807499 | free-vpn-subscriptions
+  - vmess-2170194547 | free-vpn-subscriptions
+  - vmess-2171045224 | free-vpn-subscriptions
+  - 134 | MetaFetch
+  - vmess-2173422179 | free-vpn-subscriptions
   - vmess-2170288695 | free-vpn-subscriptions
-  - vmess-2171904394 | free-vpn-subscriptions
-  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #2 | 222ms | free-nodes'
-  - vmess-2170487029 | free-vpn-subscriptions
-  - US 🇺🇸 | @Raydikalx | D21D43 | MetaFetch
-  - vmess-2170288702 | free-vpn-subscriptions
-  - vmess-2170064752 | free-vpn-subscriptions
-  - 🇺🇸 United States 150 | NodesRadar
-  - vmess-2170194633 | free-vpn-subscriptions
-  - vmess-2032477946 | free-vpn-subscriptions
-  - vmess-2170116050 | free-vpn-subscriptions
-  - vmess-2001708621 | free-vpn-subscriptions
-  - 🇯🇵 68 | MetaFetch
-  - vmess-2170194634 | free-vpn-subscriptions
-  - '[ermaozi] 🏳[www.v2nodes.com] ss- #9 | 2139ms | free-nodes'
+  - '[ermaozi] ProxyPool | 🇺🇸 美国 | USA 12 | 142ms | free-nodes'
+  - vmess-2172707209 | free-vpn-subscriptions
+  - vmess-2170064698 | free-vpn-subscriptions
+  - shadowsocks-2172650359 | free-vpn-subscriptions
+  - 🇺🇸 United States 213 | NodesRadar
+  - US 🇺🇸 | @Raydikalx | 826BF5 | MetaFetch
+  - vless-2170285625 | free-vpn-subscriptions
+  - vmess-2170486970 | free-vpn-subscriptions
+  - vmess-2172650355 | free-vpn-subscriptions
+  - vmess-2170487008 | free-vpn-subscriptions
+  - vmess-2172707211 | free-vpn-subscriptions
+  - vmess-2170486977 | free-vpn-subscriptions
+  - vless-2168855400 | free-vpn-subscriptions
+  - '[ermaozi] 🇺🇸[www.v2nodes.com] ss-US-1625... #6 | 106ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (8) | 230ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (28) | 210ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (11) | 211ms | free-nodes'
+  - US 🇺🇸 | @Raydikalx | FBA719 | MetaFetch
+  - vmess-2172650398 | free-vpn-subscriptions
+  - vmess-2163401024 | free-vpn-subscriptions
+  - '[free18] 🇨🇦_加拿大 (27) | 214ms | free-nodes'
+  - 🇺🇸 United States 183 | NodesRadar
+  - '[Eternity] 🇺🇸US-173.244.56.6-0172 | 64.144MB | 98ms | free-nodes'
+  - '[free18] 🇨🇦_加拿大 (5) | 215ms | free-nodes'
+  - vmess-2170194576 | free-vpn-subscriptions
+  - 🇺🇸 United States 064 | NodesRadar
+  - vless-2171701680 | free-vpn-subscriptions
+  - vmess-2170240989 | free-vpn-subscriptions
+  - vmess-2171045252 | free-vpn-subscriptions
+  - US 🇺🇸 | @Raydikalx | 73736F | MetaFetch
+  - US 🇺🇸 | @Raydikalx | 7DD95C | MetaFetch
+  - vless-2169880954 | free-vpn-subscriptions
+  - vless-2173468988 | free-vpn-subscriptions
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🔮🧩]_dokng.com_3372c8ef | 3804ms | free-nodes'
+  - CA 🇨🇦 | @Raydikalx | A7D452 | MetaFetch
+  - 🇺🇸 191 | MetaFetch
+  - '[ermaozi] 🇺🇸 美国 | USA #11 | 114ms | free-nodes'
+  - '[freeSub] C🟠🇺🇸hos[🤖💬🧩🎵]_dokng.com_2bae9cfa | 3417ms | free-nodes'
 rules:
 - DOMAIN-SUFFIX,local,DIRECT
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
