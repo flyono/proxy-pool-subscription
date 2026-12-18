@@ -1,23 +1,23 @@
 {
-  "updated_at": "2026-12-18 20:47:23",
+  "updated_at": "2026-12-18 22:51:52",
   "max_nodes": 100,
   "uri": {
     "sources": {
       "free-nodes-cn": 37,
-      "MetaFetch": 577,
+      "MetaFetch": 586,
       "NodesRadar": 489,
       "awesome-vpn": 30,
-      "free-vpn-subscriptions": 1993
+      "free-vpn-subscriptions": 1990
     },
     "errors": {},
-    "unique": 3011,
-    "with_endpoint": 2999,
-    "check_passed": 2947,
+    "unique": 3023,
+    "with_endpoint": 3011,
+    "check_passed": 2977,
     "kept": 100,
     "schemes_kept": {
-      "ss": 34,
-      "vless": 28,
-      "vmess": 38
+      "ss": 76,
+      "vless": 9,
+      "vmess": 15
     },
     "delay_verified": true
   },
@@ -25,23 +25,23 @@
     "sources": {
       "free-nodes-cn": 121,
       "free-nodes": 870,
-      "MetaFetch": 582,
+      "MetaFetch": 591,
       "NodesRadar": 500,
       "awesome-vpn": 30,
-      "free-vpn-subscriptions": 1993
+      "free-vpn-subscriptions": 1990
     },
     "errors": {},
-    "unique": 3066,
-    "with_endpoint": 3066,
-    "check_passed": 3010,
+    "unique": 3059,
+    "with_endpoint": 3059,
+    "check_passed": 3019,
     "delay_tested": 900,
-    "delay_passed": 806,
-    "cn_delay_passed": 772,
+    "delay_passed": 812,
+    "cn_delay_passed": 745,
     "kept": 100,
     "types_kept": {
-      "ss": 34,
-      "vless": 28,
-      "vmess": 38
+      "ss": 76,
+      "vless": 9,
+      "vmess": 15
     }
   }
 }
