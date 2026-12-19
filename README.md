@@ -2,7 +2,7 @@
 
 Daily updated proxy pool aggregated from publicly published node feeds,
 deduplicated and verified end to end with a Mihomo delay test. Last update:
-**2026-12-19 20:17:34** (UTC).
+**2026-12-19 22:13:54** (UTC).
 
 ## Subscription links
 
@@ -15,8 +15,8 @@ Clash/Mihomo so the client re-tests nodes and picks a working one.
 
 ## Current pool
 
-- Clash/Mihomo nodes kept: 100 (delay-test passed: 811 of 900 tested, unique seen: 2991)
-- Universal nodes kept: 99 (check passed: 2989, unique seen: 3028)
+- Clash/Mihomo nodes kept: 100 (delay-test passed: 810 of 900 tested, unique seen: 3010)
+- Universal nodes kept: 100 (check passed: 3000, unique seen: 3030)
 
 ## How it updates
 
